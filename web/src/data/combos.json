@@ -1290,6 +1290,60 @@
    "total_from_scratch": 7.01,
    "verified_date": "2026-11-12",
    "reel_url": "https://www.instagram.com/reel/DfpLvlpjhc_/"
+  },
+  {
+   "caveats": [
+    "Casting both pieces costs 9 mana total ({4} + {4}{W}).",
+    "The mana alone doesn't win the game — you need a mana sink or an X-spell to spend it on.",
+    "Artifact removal, or removing Barrenton Medic before Effigy enters, stops the setup.",
+    "You choose when to stop. This loop never forces a draw."
+   ],
+   "color_identity": [
+    "W",
+    "U"
+   ],
+   "combo_type": "infinite",
+   "episode": 23,
+   "id": "machine-gods-effigy-barrenton-medic",
+   "loop_steps": [
+    "With Barrenton Medic on the battlefield, cast Machine God's Effigy and have it enter as a copy of Medic. The copy is a noncreature artifact with Medic's abilities and '{T}: Add {U}.'",
+    "Tap the copy for {U}, then put a -1/-1 counter on it to untap it.",
+    "Repeat forever — infinite blue mana, one -1/-1 counter per lap. The counters are harmless because the copy isn't a creature."
+   ],
+   "outcome": "Infinite blue mana: Machine God's Effigy enters as a copy of Barrenton Medic, a noncreature artifact that taps for {U}. Tap it for blue, then pay a -1/-1 counter to untap it — the counters do nothing to a noncreature — and repeat. Pair the mana with any sink or X-spell to win.",
+   "payoff_class": "mana",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/9/8/98980aaa-2932-4513-af7e-ada537b899e3.jpg?1783919698",
+     "finish": "nonfoil",
+     "name": "Machine God's Effigy",
+     "oracle_id": "64ebdd6f-acde-4aab-a86b-2798bad5f70c",
+     "oracle_text": "You may have this artifact enter as a copy of any creature on the battlefield, except it's an artifact and it has \"{T}: Add {U}.\" (It's not a creature.)\n{T}: Add {U}.",
+     "price": 5.81,
+     "printing": "BRC #63",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/8/8/8888e0aa-3682-4800-9c50-fff5d5c9547d.jpg?1783942770",
+     "finish": "nonfoil",
+     "name": "Barrenton Medic",
+     "oracle_id": "17661062-928c-4e33-a4f3-92ddc9d8c817",
+     "oracle_text": "{T}: Prevent the next 1 damage that would be dealt to any target this turn.\nPut a -1/-1 counter on this creature: Untap this creature.",
+     "price": 0.24,
+     "printing": "SHM #4",
+     "role": "spark"
+    }
+   ],
+   "prerequisites": [
+    "Barrenton Medic on the battlefield",
+    "Machine God's Effigy in hand — cast it, entering as a copy of Barrenton Medic",
+    "9 mana to cast both pieces ({4} + {4}{W})"
+   ],
+   "slug": "machine-gods-effigy-barrenton-medic",
+   "title": "Machine God's Effigy + Barrenton Medic",
+   "total_from_scratch": 6.05,
+   "verified_date": "2026-11-13",
+   "reel_url": ""
   }
  ]
 }
