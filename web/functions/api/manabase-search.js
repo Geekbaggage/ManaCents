@@ -362,8 +362,8 @@ export async function onRequestGet({ request }) {
       faceRows: META.served_face_rows,
       cheapestSetTotal: META.cheapest_set_total,
       coverageNote:
-        "All 1,212 Commander-legal lands searchable; 0 held; 100 excluded " +
-        "(3 banned + 97 not Commander-legal).",
+        "All 1,235 Commander-legal lands searchable; 0 held; 78 excluded " +
+        "(3 banned + 75 not Commander-legal).",
     },
     results: page.map((r) => publicRow(r, type)),
   });

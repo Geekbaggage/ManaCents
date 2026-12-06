@@ -51,30 +51,30 @@ async function allRows(query = "") {
 
 test("no params: full served set, cheapest first, honest meta", async () => {
   const body = await getOk("");
-  assert.equal(body.meta.total, 1212);
+  assert.equal(body.meta.total, 1235);
   assert.equal(body.meta.returned, 50);
   assert.equal(body.meta.sort, "price_asc");
-  assert.equal(body.meta.priceSnapshot, "2026-11-07");
+  assert.equal(body.meta.priceSnapshot, "2026-12-06");
   // Phase 5: Charlie's editorial sort is the ranking now (Q14); most-used
   // is still unavailable (Q3) — the note says both, plainly.
   assert.equal(body.meta.rankingSnapshot, "2026-11-07");
   assert.equal(body.meta.rankingLabel, "Best budget — researched");
   assert.match(body.meta.rankingNote, /editorial sort/i);
   assert.match(body.meta.rankingNote, /Most-used ranking is still not/);
-  assert.equal(body.meta.servedCount, 1212);
+  assert.equal(body.meta.servedCount, 1235);
   assert.equal(body.meta.heldCount, 0);
   assert.equal(body.meta.heldFaceRows, 0);
   assert.equal(body.meta.heldFetchRows, 0);
   assert.equal(body.meta.faceRows, 101);
-  assert.equal(body.meta.cheapestSetTotal, 20196.94);
+  assert.equal(body.meta.cheapestSetTotal, 20586.96);
   assert.equal(body.meta.budgetTypes.length, 25);
   assert.equal(body.meta.preorderWatch.length, 7);
-  assert.match(body.meta.coverageNote, /All 1,212 Commander-legal lands searchable/);
+  assert.match(body.meta.coverageNote, /All 1,235 Commander-legal lands searchable/);
   assert.match(body.meta.coverageNote, /0 held/);
   // Cheapest first: non-decreasing prices across the page.
   const prices = body.results.map((r) => r.cheapest.price);
   assert.deepEqual(prices, [...prices].sort((a, b) => a - b));
-  assert.equal(body.results[0].cheapest.price, 0.06);
+  assert.equal(body.results[0].cheapest.price, 0.04);
 });
 
 test("colors=WU: every result produces W or U (unconditionally or conditionally); Tower in, Blood Crypt out", async () => {
@@ -102,7 +102,7 @@ test("colors=WU: every result produces W or U (unconditionally or conditionally)
 
 test("colors=C returns only colorless-only lands", async () => {
   const body = await getOk("colors=C&limit=100");
-  assert.equal(body.meta.total, 308);
+  assert.equal(body.meta.total, 309);
   for (const r of body.results) {
     assert.deepEqual(r.colors_produced, [], `${r.name} produces colors but matched C`);
   }
@@ -230,10 +230,13 @@ test("conditional production matches color searches (CEO decision, Nov 6)", asyn
   // the 10 one-color verges gain matches only via their conditional color.
   // Phase 5 (face rows wired in, +101 rows): W 396, U 399, B 406, R 395,
   // G 396, WU 591, WUBRG 906, C 308.
+  // Dec 6, 2026 refresh (1,235 served — the 23 Star Trek lands joined the
+  // roster Nov 15): W 407, U 411, B 417, R 406, G 407, WU 607, WUBRG 928,
+  // C 309.
   for (const [q, expected] of [
-    ["colors=W", 396], ["colors=U", 399], ["colors=B", 406],
-    ["colors=R", 395], ["colors=G", 396], ["colors=WU", 591],
-    ["colors=WUBRG", 906], ["colors=C", 308],
+    ["colors=W", 407], ["colors=U", 411], ["colors=B", 417],
+    ["colors=R", 406], ["colors=G", 407], ["colors=WU", 607],
+    ["colors=WUBRG", 928], ["colors=C", 309],
   ]) {
     const body = await getOk(`${q}&limit=1`);
     assert.equal(body.meta.total, expected, `${q}: expected ${expected}, got ${body.meta.total}`);
@@ -263,13 +266,13 @@ test("conditional production matches color searches (CEO decision, Nov 6)", asyn
   // The fetchland CI correction (Nov 7, CI [] — colorless) moved fits U
   // 416 → 426: the 10 fetchlands now fit every commander.
   const fitsU = await allRows("colors=U&mode=fits");
-  assert.equal(fitsU.length, 426);
+  assert.equal(fitsU.length, 431);
   assert.ok(!fitsU.some((r) => r.name === "Nimbus Maze"), "Nimbus Maze CI is [U, W] — does not fit U");
 });
 
 test("include_basics=0 hides the 12 basics", async () => {
   const body = await getOk("include_basics=0&limit=100");
-  assert.equal(body.meta.total, 1200);
+  assert.equal(body.meta.total, 1223);
   assert.ok(!body.results.some((r) => r.is_basic));
   assert.ok(!body.results.some((r) => r.name === "Plains"));
 });
@@ -279,10 +282,12 @@ test("max_price, untapped_only, game_changer and cycle filters", async () => {
   assert.ok(cheap.results.every((r) => r.cheapest.price <= 0.25));
   const untapped = await getOk("untapped_only=1&limit=100");
   assert.ok(untapped.results.every((r) => r.entry.status === "untapped"));
-  // Phase 5: 525 untapped land drops. The 32 transform-back rows whose land
-  // face enters untapped are NOT untapped land drops (transformation only),
-  // so they are excluded here even though their entry status is untapped.
-  assert.equal(untapped.meta.total, 525);
+  // Phase 5: 525 untapped land drops (532 on the Dec 6, 2026 snapshot, with
+  // the Star Trek lands in the roster). The 32 transform-back rows whose
+  // land face enters untapped are NOT untapped land drops (transformation
+  // only), so they are excluded here even though their entry status is
+  // untapped.
+  assert.equal(untapped.meta.total, 532);
   assert.ok(!untapped.results.some(
     (r) => r.status === "face_row" && r.land_drop.code === "requires_transformation"
   ));
@@ -291,7 +296,7 @@ test("max_price, untapped_only, game_changer and cycle filters", async () => {
   assert.ok(gcOnly.results.every((r) => r.game_changer));
   const noGc = await getOk("game_changer=exclude&limit=100");
   assert.ok(noGc.results.every((r) => !r.game_changer));
-  assert.equal(noGc.meta.total, 1205);
+  assert.equal(noGc.meta.total, 1228);
   const shock = await getOk("cycle=shock&limit=100");
   assert.equal(shock.meta.total, 11);
   assert.ok(shock.results.every((r) => r.cycle === "shock"));
@@ -342,7 +347,7 @@ test("invalid inputs are 400, never silently rewritten", async () => {
 
 test("fetchlands served with the fetch model; no banned rows; face rows served (Nov 7)", async () => {
   const rows = await allRows();
-  assert.equal(rows.length, 1212);
+  assert.equal(rows.length, 1235);
   assert.ok(rows.every((r) => !r.banned), "a banned row leaked");
   for (const banned of ["Karakas", "Library of Alexandria", "Tolarian Academy"]) {
     assert.ok(!rows.some((r) => r.name === banned));
@@ -390,7 +395,7 @@ test("fetchlands served with the fetch model; no banned rows; face rows served (
   assert.ok(needsTransform.every((r) => r.face_class === "transform_back"));
   // One canonical identity per row: no duplicate oracle_ids, and a face
   // row's buy name is the full canonical card name (one purchase).
-  assert.equal(new Set(rows.map((r) => r.oracle_id)).size, 1212);
+  assert.equal(new Set(rows.map((r) => r.oracle_id)).size, 1235);
   assert.ok(faceRows.every((r) => r.buy_name === r.name));
   // Buy-set default is exactly the non-basics (Q1) — face rows included.
   assert.ok(rows.every((r) => r.in_buy_set_by_default === !r.is_basic));
@@ -440,7 +445,7 @@ test("best_budget: two_color_fixing ranked view — rank order, ties, unranked t
   const rank1 = ranked.filter((r) => r.budget_rank === 1);
   assert.equal(rank1.length, 10);
   assert.equal(rank1[0].name, "Battlefield Forge");
-  assert.equal(rank1[0].cheapest.price, 0.23);
+  assert.equal(rank1[0].cheapest.price, 0.21);
   const norm = (n) => n.toLowerCase().replace(/[^a-z0-9]/g, "");
   for (let i = 1; i < rank1.length; i++) {
     const a = rank1[i - 1], b = rank1[i];
@@ -453,7 +458,7 @@ test("best_budget: two_color_fixing ranked view — rank order, ties, unranked t
   // Rank 4 = the check cycle (10 members, symmetric tie).
   const rank4 = ranked.filter((r) => r.budget_rank === 4);
   assert.equal(rank4.length, 10);
-  assert.equal(rank4[0].name, "Isolated Chapel");
+  assert.equal(rank4[0].name, "Clifftop Retreat");
   // Unranked tail is alphabetical by normalized name (null rank is
   // unreviewed, not worst quality) and carries its context/sources as null.
   const unrankedNorm = unranked.map((r) => norm(r.name));
@@ -514,27 +519,37 @@ test("best_budget: preorder separation — the 7 preorder-only cards", async () 
   // the UI can show them separately as a preorder watch list, never as
   // buy-now budget picks.
   const rows = await allRows("type=two_color_fixing&sort=best_budget");
+  // Dec 6, 2026: the Star Trek set RELEASED on Nov 13, so its printings are
+  // released printings now and are legitimately the cheapest on these rows
+  // (released_at 2026-11-13 ≤ snapshot) — preorder separation holds because
+  // no FUTURE-release printing is any row's cheapest. The served prices
+  // below are the Dec 6 snapshot's released prices for the 7 watch cards;
+  // Temple Garden's released price has since fallen under $5, so the old
+  // blanket "> $5" pin no longer holds — each price is pinned exactly.
+  const watchPrices = {
+    "Godless Shrine": 6.76, "Hallowed Fountain": 6.50, "Sacred Foundry": 7.37,
+    "Stomping Ground": 5.98, "Temple Garden": 4.92, "Training Center": 8.03,
+    "Watery Grave": 7.89,
+  };
   for (const name of body.meta.preorderWatch.map((w) => w.name)) {
     const row = rows.find((r) => r.name === name);
     assert.ok(row, `${name} is a member of the type view`);
     assert.equal(row.budget_rank, null, `${name} must not be ranked`);
     assert.equal(row.preorder_only_under_5, true, `${name} must carry the preorder flag`);
-    assert.ok(row.cheapest.price > 5, `${name} served price must be the released price, got $${row.cheapest.price}`);
+    assert.equal(row.cheapest.price, watchPrices[name], `${name} served price must be the Dec 6 released price`);
   }
-  // The served prices are the corrected RELEASED prices (Phase 5 preorder
-  // fix), not the Nov 13 preorder prices the old data showed.
   const fountain = rows.find((r) => r.name === "Hallowed Fountain");
-  assert.equal(fountain.cheapest.price, 7.55);
-  assert.equal(fountain.cheapest.printing, "ECL #265");
+  assert.equal(fountain.cheapest.price, 6.50);
+  assert.equal(fountain.cheapest.printing, "TRK #286");
 });
 
-test("max_price boundary: inclusive at the cheapest row, 1004 rows at $5", async () => {
+test("max_price boundary: inclusive at the cheapest row, 1029 rows at $5", async () => {
   const at6 = await getOk("max_price=0.06&limit=100");
-  assert.equal(at6.meta.total, 4);
+  assert.equal(at6.meta.total, 3);
   const at5c = await getOk("max_price=0.05&limit=100");
-  assert.equal(at5c.meta.total, 0);
+  assert.equal(at5c.meta.total, 1);
   const at5 = await getOk("max_price=5&limit=1");
-  assert.equal(at5.meta.total, 1004);
+  assert.equal(at5.meta.total, 1029);
   assert.ok(at5.results.every((r) => r.cheapest.price <= 5));
 });
 
@@ -568,13 +583,13 @@ test("face rows via API: modal Pathway + Adventure render with face data", async
   assert.equal(aclazotz.land_drop.code, "requires_transformation");
 });
 
-test("coverage arithmetic: 1,212 served + 0 held = 1,212 legal; + 100 excluded = 1,312 roster", async () => {
+test("coverage arithmetic: 1,235 served + 0 held = 1,235 legal; + 78 excluded = 1,313 cards", async () => {
   const body = await getOk("limit=1");
-  assert.equal(body.meta.servedCount + body.meta.heldCount, 1212);
-  assert.equal(body.meta.servedCount + body.meta.heldCount + body.meta.excludedCount, 1312);
-  assert.equal(body.meta.servedCount, 1212);
+  assert.equal(body.meta.servedCount + body.meta.heldCount, 1235);
+  assert.equal(body.meta.servedCount + body.meta.heldCount + body.meta.excludedCount, 1313);
+  assert.equal(body.meta.servedCount, 1235);
   assert.equal(body.meta.heldCount, 0);
-  assert.equal(body.meta.excludedCount, 100);
+  assert.equal(body.meta.excludedCount, 78);
 });
 
 // ---- Search-fix + Browse-full-catalog (Nov 7): cycleCounts + paging ----
@@ -585,7 +600,7 @@ test("meta.cycleCounts: true full counts + price ranges per cycle (Browse tab)",
   assert.ok(Array.isArray(counts), "cycleCounts must be an array");
   assert.equal(counts.length, 29, "one entry per cycle in the serving data");
   // Counts sum to the full served set, and every row's cycle is listed.
-  assert.equal(counts.reduce((n, c) => n + c.count, 0), 1212);
+  assert.equal(counts.reduce((n, c) => n + c.count, 0), 1235);
   // The fetch cycle is served now (10 rows).
   const fetch = counts.find((c) => c.id === "fetch");
   assert.ok(fetch, "fetch cycle present in cycleCounts");
@@ -603,19 +618,19 @@ test("meta.cycleCounts: true full counts + price ranges per cycle (Browse tab)",
     assert.equal(c.minPrice, Math.min(...prices), `${c.id} min price`);
     assert.equal(c.maxPrice, Math.max(...prices), `${c.id} max price`);
   }
-  // Largest group is unclassified (861) — it gets its own Browse group at
+  // Largest group is unclassified (869) — it gets its own Browse group at
   // the end, not dropped. Sorted count-desc, then id (deterministic).
   assert.equal(counts[0].id, "unclassified");
-  assert.equal(counts[0].count, 861);
+  assert.equal(counts[0].count, 869);
   const sorted = [...counts].sort((a, b) => b.count - a.count || (a.id < b.id ? -1 : 1));
   assert.deepEqual(counts.map((c) => c.id), sorted.map((c) => c.id));
 });
 
 test("cycle paging: full membership, no truncation, no duplicates (Browse tab)", async () => {
-  // Unclassified is the biggest cycle (861 rows = 9 pages at limit 100).
+  // Unclassified is the biggest cycle (869 rows = 9 pages at limit 100).
   const rows = await allRows("cycle=unclassified&sort=name");
-  assert.equal(rows.length, 861);
-  assert.equal(new Set(rows.map((r) => r.oracle_id)).size, 861);
+  assert.equal(rows.length, 869);
+  assert.equal(new Set(rows.map((r) => r.oracle_id)).size, 869);
   assert.ok(rows.every((r) => r.cycle === "unclassified"));
   const names = rows.map((r) => r.name);
   assert.deepEqual(names, [...names].sort());
@@ -651,7 +666,7 @@ test("Fetch lands button filter: the exact request it issues shows all 10 (CEO, 
       "Verdant Catacombs", "Windswept Heath", "Wooded Foothills"].sort()
   );
   assert.equal(body.results[0].name, "Windswept Heath");
-  assert.equal(body.results[0].cheapest.price, 11.75);
+  assert.equal(body.results[0].cheapest.price, 12.08);
 });
 
 test("fetchlands fits legality at the API (corrected Nov 7): colorless CI fits every commander", async () => {
