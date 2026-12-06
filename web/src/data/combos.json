@@ -1343,7 +1343,812 @@
    "title": "Machine God's Effigy + Barrenton Medic",
    "total_from_scratch": 6.05,
    "verified_date": "2026-11-13",
-   "reel_url": ""
+   "reel_url": "https://www.instagram.com/reel/Dfrq-DXif_v/"
+  },
+  {
+   "caveats": [
+    "Casting both partners costs 9 mana total ({4}{G}{G} + {2}{R}).",
+    "The Rocks alone don't win the game — each one can be equipped and thrown for 2 damage, but that takes a creature to carry it and {1} per Rock, so you need an artifact-entry or landfall payoff to win.",
+    "Gruul Turf enters tapped, and the bounce costs the land drop each lap.",
+    "Removing Kodama or Toggo stops the loop.",
+    "Kodama says 'may' — you choose when to stop. This loop never forces a draw."
+   ],
+   "color_identity": [
+    "R",
+    "G"
+   ],
+   "combo_type": "infinite",
+   "episode": 24,
+   "id": "kodama-of-the-east-tree-toggo-gruul-turf",
+   "loop_steps": [
+    "With Kodama of the East Tree and Toggo, Goblin Weaponsmith on the battlefield, play Gruul Turf. Turf enters tapped; its trigger returns itself to hand, and Toggo's landfall creates a Rock. Decline the first Kodama trigger.",
+    "The Rock enters — Kodama triggers (Rock mana value 0). Put Gruul Turf back from your hand. Turf entering this way does not trigger Kodama again.",
+    "Turf entering triggers Toggo again and bounces itself back to hand. The next Rock triggers Kodama again. Repeat forever — infinite Rocks."
+   ],
+   "outcome": "Infinite Rocks: Kodama of the East Tree and Toggo, Goblin Weaponsmith turn Gruul Turf's bounce into an endless loop — every lap makes another Rock. The Rocks alone win nothing; pair them with an artifact-entry or landfall payoff to close the game.",
+   "payoff_class": "tokens",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/a/f/af5105ee-09e2-4344-ab39-00f0e9034c47.jpg?1783928789",
+     "finish": "nonfoil",
+     "name": "Kodama of the East Tree",
+     "oracle_id": "cb1afab6-b9c8-4b9c-840b-24106523a783",
+     "oracle_text": "Reach\nWhenever another permanent you control enters, if it wasn't put onto the battlefield with this ability, you may put a permanent card with equal or lesser mana value from your hand onto the battlefield.\nPartner (You can have two commanders if both have partner.)",
+     "price": 4.23,
+     "printing": "CMR #239",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/7/4/74fb5f8a-f0bf-44bb-b64e-79f2395cd49d.jpg?1783910064",
+     "finish": "nonfoil",
+     "name": "Toggo, Goblin Weaponsmith",
+     "oracle_id": "d334717a-f3a8-4ffa-bdc9-44ae7bdcc772",
+     "oracle_text": "Landfall — Whenever a land you control enters, create a colorless Equipment artifact token named Rock with \"Equipped creature has '{1}, {T}, Sacrifice Rock: This creature deals 2 damage to any target'\" and equip {1}.\nPartner (You can have two commanders if both have partner.)",
+     "price": 0.24,
+     "printing": "PLST #CMR-204",
+     "role": "spark"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/7/5/75fcea4c-1fc4-4476-8b95-90134d7841e7.jpg?1783935502",
+     "finish": "nonfoil",
+     "name": "Gruul Turf",
+     "oracle_id": "657243dd-e479-4f4b-99d2-09b55d833a35",
+     "oracle_text": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {R}{G}.",
+     "price": 0.23,
+     "printing": "IMA #239",
+     "role": "enabler"
+    }
+   ],
+   "prerequisites": [
+    "Kodama of the East Tree and Toggo, Goblin Weaponsmith on the battlefield",
+    "Gruul Turf in hand",
+    "9 mana to cast both partners ({4}{G}{G} + {2}{R})"
+   ],
+   "slug": "kodama-of-the-east-tree-toggo-gruul-turf",
+   "title": "Kodama of the East Tree + Toggo, Goblin Weaponsmith + Gruul Turf",
+   "total_from_scratch": 4.7,
+   "verified_date": "2026-11-15",
+   "reel_url": "https://www.instagram.com/reel/DfxDXImj8qm/"
+  },
+  {
+   "caveats": [
+    "You need a way to deal the first damage to Brash Taunter — its fight ability, combat damage, or any ping. The two cards alone don't start the loop.",
+    "This loop is mandatory — there is no 'may' anywhere. If the damage can't finish the opponent (can't-lose effects, damage prevention), the loop never ends and the game draws (CR 733.4).",
+    "Removing the Aura or Taunter stops new laps (triggers already on the stack still resolve).",
+    "Brash Taunter is in the Endless Punishment precon — check your collection before you buy.",
+    "Taunter is indestructible, so it survives its own reflected damage."
+   ],
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "combo_type": "infinite",
+   "episode": 25,
+   "id": "brash-taunter-guilty-conscience",
+   "loop_steps": [
+    "With Brash Taunter on the battlefield enchanted by Guilty Conscience, deal 1 damage to Brash Taunter — its fight ability can do it, or combat damage, or any ping.",
+    "Brash Taunter triggers and deals 1 damage to a target opponent. Guilty Conscience triggers (the enchanted creature dealt damage) and the Aura deals 1 damage to Brash Taunter.",
+    "Brash Taunter is dealt damage again, so it triggers again and deals 1 to an opponent. Repeat forever — infinite damage, 1 per lap. Starting with more damage makes bigger laps, and you can aim each lap at a new target."
+   ],
+   "outcome": "Infinite damage: Brash Taunter and Guilty Conscience turn one point of damage into a Goblin feedback loop — every lap hits an opponent for 1, and the loop only stops when the opponent loses or the Aura or Taunter leaves. If the damage can't finish the opponent, the mandatory loop draws the game.",
+   "payoff_class": "damage",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/e/7/e7a21fd4-eea7-4ec9-b21e-92a9270d2578.jpg?1783930554",
+     "finish": "nonfoil",
+     "name": "Brash Taunter",
+     "oracle_id": "3e41648f-c5a9-4b26-b97e-8176fe5e9c85",
+     "oracle_text": "Indestructible\nWhenever this creature is dealt damage, it deals that much damage to target opponent.\n{2}{R}, {T}: This creature fights another target creature.",
+     "price": 2.34,
+     "printing": "PM21 #133p",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/6/7/67b8701c-0f03-4ad0-9097-3caf885abd59.jpg?1783944892",
+     "finish": "nonfoil",
+     "name": "Guilty Conscience",
+     "oracle_id": "a1439ace-5880-4fb8-a321-ec8063e7ed0e",
+     "oracle_text": "Enchant creature\nWhenever enchanted creature deals damage, this Aura deals that much damage to that creature.",
+     "price": 1.29,
+     "printing": "SCG #17",
+     "role": "spark"
+    }
+   ],
+   "prerequisites": [
+    "Brash Taunter on the battlefield enchanted by Guilty Conscience",
+    "A way to deal the first damage to Brash Taunter (its fight ability, combat, or any ping)",
+    "6 mana to cast both pieces ({4}{R} + {W})"
+   ],
+   "slug": "brash-taunter-guilty-conscience",
+   "title": "Brash Taunter + Guilty Conscience",
+   "total_from_scratch": 3.63,
+   "verified_date": "2026-11-17",
+   "reel_url": "https://www.instagram.com/reel/Df2cEvEjDMQ/"
+  },
+  {
+   "caveats": [
+    "Casting all three pieces costs 8 mana total ({1}{R}{G} + {2} + {3}), and Pili-Pala must be ready to untap.",
+    "Pili-Pala needs haste or a turn under your control to pay the untap cost (summoning sickness) — it can't start the loop the turn it lands unless it has haste.",
+    "Each lap nets zero mana — the loop converts green into any color, one per lap. You need a mana sink to win with it.",
+    "All activations are voluntary — this loop never forces a draw.",
+    "Removing any of the three pieces stops the loop.",
+    "None of the three has ever been printed in a Commander precon — no collection check needed."
+   ],
+   "color_identity": [
+    "R",
+    "G"
+   ],
+   "combo_type": "infinite",
+   "episode": 26,
+   "id": "meria-scholar-of-antiquity-pili-pala-heartstone",
+   "loop_steps": [
+    "With Meria, Scholar of Antiquity, Pili-Pala, and Heartstone on the battlefield and Pili-Pala ready, tap Pili-Pala with Meria's ability to add {G}.",
+    "Heartstone reduces Pili-Pala's untap cost from {2} to {1}. Spend the {G} to untap Pili-Pala — it adds one mana of any color.",
+    "Repeat forever — infinite mana of any color, one per lap. Each lap nets zero mana, but converts green into any color you need."
+   ],
+   "outcome": "Infinite mana: Meria, Scholar of Antiquity turns Pili-Pala into a mana engine — Heartstone makes the untap cheap enough that every lap banks one mana of any color. Spend it on anything; the loop itself wins nothing without a sink.",
+   "payoff_class": "mana",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/3/7/378b99b7-9b7b-4596-b41e-641ff4630d99.jpg?1783921233",
+     "finish": "nonfoil",
+     "name": "Meria, Scholar of Antiquity",
+     "oracle_id": "24aaadda-ef1c-44eb-9b01-4847bf454cd5",
+     "oracle_text": "Tap an untapped nontoken artifact you control: Add {G}.\nTap two untapped nontoken artifacts you control: Exile the top card of your library. You may play it this turn.",
+     "price": 0.23,
+     "printing": "DMU #305",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/4/8/4892c152-1f4a-4616-8e7f-0ca4911e621a.jpg?1783942710",
+     "finish": "nonfoil",
+     "name": "Pili-Pala",
+     "oracle_id": "ad97333e-733c-402f-8ca3-e836c96b843c",
+     "oracle_text": "Flying\n{2}, {Q}: Add one mana of any color. ({Q} is the untap symbol.)",
+     "price": 2.77,
+     "printing": "SHM #258",
+     "role": "spark"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/b/d/bd87e7b3-ec8e-4201-8f15-763da210e081.jpg?1787738538",
+     "finish": "nonfoil",
+     "name": "Heartstone",
+     "oracle_id": "8f8ebf49-37c5-4da0-9cee-84ad22ab5d37",
+     "oracle_text": "Activated abilities of creatures cost {1} less to activate. This effect can't reduce the mana in that cost to less than one mana.",
+     "price": 1.59,
+     "printing": "PLST #STH-134",
+     "role": "enabler"
+    }
+   ],
+   "prerequisites": [
+    "Meria, Scholar of Antiquity, Pili-Pala, and Heartstone on the battlefield",
+    "Pili-Pala ready (haste, or under your control since your turn began)",
+    "8 mana to cast all three pieces ({1}{R}{G} + {2} + {3})"
+   ],
+   "slug": "meria-scholar-of-antiquity-pili-pala-heartstone",
+   "title": "Meria, Scholar of Antiquity + Pili-Pala + Heartstone",
+   "total_from_scratch": 4.59,
+   "verified_date": "2026-11-18",
+   "reel_url": "https://www.instagram.com/reel/Df6Xp9gCYVB/"
+  },
+  {
+   "caveats": [
+    "Casting both pieces costs 7 mana total ({3}{W} + {2}{R}), and Felidar Guardian must be on the battlefield before Cursed Mirror is cast.",
+    "The loop alone wins nothing — it just blinks forever. Bring an ETB payoff (Impact Tremors, Purphoros, Altar of the Brood) to turn the blinks into a win.",
+    "Cursed Mirror needs a creature on the battlefield to copy, and each copy lasts only until end of turn — run the loop the turn the Mirror enters.",
+    "Every 'may' is voluntary — stop choosing and the loop stops. This loop never forces a draw.",
+    "Cursed Mirror is in the Reality Fracture Commander precon (its cheapest printing is the precon one), plus six more Commander decks — check your collection before you buy.",
+    "Removing either piece stops the loop."
+   ],
+   "color_identity": [
+    "R",
+    "W"
+   ],
+   "combo_type": "infinite",
+   "episode": 27,
+   "id": "felidar-guardian-cursed-mirror",
+   "loop_steps": [
+    "With Felidar Guardian on the battlefield, cast Cursed Mirror — it enters as a copy of Felidar Guardian, with haste.",
+    "The copy's enters-the-battlefield trigger exiles the real Felidar Guardian, then returns it. Felidar Guardian returns and its trigger exiles Cursed Mirror, then returns it.",
+    "Cursed Mirror re-enters as a fresh copy of Felidar Guardian. Repeat forever — infinite blinks, one per lap."
+   ],
+   "outcome": "Infinite blinks: Cursed Mirror becomes a copy of Felidar Guardian, and the two keep blinking each other forever — infinite enters-the-battlefield triggers. The blinks alone win nothing; pair them with an ETB payoff to finish the game.",
+   "payoff_class": "etb",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/b/8/b8adc1ba-969c-4597-ba96-7469669bf0bb.jpg?1783932390",
+     "finish": "nonfoil",
+     "name": "Felidar Guardian",
+     "oracle_id": "33869ba6-13e5-4e48-8963-92f7965648fb",
+     "oracle_text": "When this creature enters, you may exile another target permanent you control, then return that card to the battlefield under its owner's control.",
+     "price": 2.13,
+     "printing": "PLST #AER-19",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/1/e/1e82aa17-1eac-49e8-8a63-50357e564997.jpg?1789599820",
+     "finish": "nonfoil",
+     "name": "Cursed Mirror",
+     "oracle_id": "4d67e2a7-4aa7-44cc-853b-500d7aac046d",
+     "oracle_text": "{T}: Add {R}.\nAs this artifact enters, you may have it become a copy of any creature on the battlefield until end of turn, except it has haste.",
+     "price": 0.27,
+     "printing": "FRC #49",
+     "role": "spark"
+    }
+   ],
+   "prerequisites": [
+    "Felidar Guardian on the battlefield",
+    "Cursed Mirror in hand",
+    "7 mana to cast both pieces ({3}{W} + {2}{R})"
+   ],
+   "slug": "felidar-guardian-cursed-mirror",
+   "title": "Felidar Guardian + Cursed Mirror",
+   "total_from_scratch": 2.4,
+   "verified_date": "2026-11-20",
+   "reel_url": "https://www.instagram.com/reel/Df-I4qbCRal/"
+  },
+  {
+   "caveats": [
+    "Combat-only — the Warform is sacrificed at the beginning of the next end step, so spend the mana before the phase ends.",
+    "Casting all three pieces costs 13 mana total ({2}{U}{B}{R} + {4} + {4}) before the loop starts.",
+    "Infinite mana alone wins nothing — bring a mana sink to spend it on.",
+    "Mishra, Eminent One and Thran Dynamo are both in Commander precons, and their cheapest printings ARE precon printings — check your collection before you buy. Voltaic Construct has only ever had one printing (Darksteel), never in a precon.",
+    "Removing any piece stops the loop."
+   ],
+   "color_identity": [
+    "B",
+    "R",
+    "U"
+   ],
+   "combo_type": "infinite",
+   "episode": 28,
+   "id": "mishra-eminent-one-thran-dynamo-voltaic-construct",
+   "loop_steps": [
+    "At the beginning of combat on your turn, Mishra, Eminent One creates a token copy of Thran Dynamo — Mishra's Warform, a 4/4 Construct artifact creature with haste.",
+    "Voltaic Construct untaps the Warform for {2} (it is an artifact creature). Tap the Warform for {C}{C}{C} — one mana more than the untap cost.",
+    "Repeat forever — infinite colorless mana, one extra per lap."
+   ],
+   "outcome": "Infinite colorless mana: Mishra's Warform copy of Thran Dynamo taps for three, Voltaic Construct untaps it for two, netting one mana per lap. The mana alone wins nothing; pair it with a mana sink to finish the game.",
+   "payoff_class": "mana",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/7/f/7f5b1daa-ec45-48de-9496-6ca5b491a0dc.jpg?1783919726",
+     "finish": "foil",
+     "name": "Mishra, Eminent One",
+     "oracle_id": "d3438037-3efd-4ce0-88ec-6d48ab521992",
+     "oracle_text": "At the beginning of combat on your turn, create a token that's a copy of target noncreature artifact you control, except its name is Mishra's Warform and it's a 4/4 Construct artifact creature in addition to its other types. It gains haste until end of turn. Sacrifice it at the beginning of the next end step.",
+     "price": 0.35,
+     "printing": "BRC #1",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/8/7/873d52a8-f10e-4116-8511-bf63aeb2e413.jpg?1783903185",
+     "finish": "nonfoil",
+     "name": "Thran Dynamo",
+     "oracle_id": "a699c663-8131-4045-9265-a83e86609374",
+     "oracle_text": "{T}: Add {C}{C}{C}.",
+     "price": 3.37,
+     "printing": "MSC #290",
+     "role": "spark"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/a/1/a1ca55ec-d262-40d8-b654-40e177bcfd6e.jpg?1783944415",
+     "finish": "nonfoil",
+     "name": "Voltaic Construct",
+     "oracle_id": "f5677831-6ca9-4c7b-b02d-f44079c3f663",
+     "oracle_text": "{2}: Untap target artifact creature.",
+     "price": 2.75,
+     "printing": "DST #156",
+     "role": "enabler"
+    }
+   ],
+   "prerequisites": [
+    "Mishra, Eminent One on the battlefield",
+    "Thran Dynamo and Voltaic Construct on the battlefield",
+    "13 mana to cast all three pieces ({2}{U}{B}{R} + {4} + {4})"
+   ],
+   "slug": "mishra-eminent-one-thran-dynamo-voltaic-construct",
+   "title": "Mishra, Eminent One + Thran Dynamo + Voltaic Construct",
+   "total_from_scratch": 6.47,
+   "verified_date": "2026-11-21",
+   "reel_url": "https://www.instagram.com/reel/DgB0bfVCd9N/"
+  },
+  {
+   "caveats": [
+    "Copies aren't cast, so they don't raise your storm count.",
+    "A counterspell on the Chain of Smog or removing Storm-Kiln Artist stops the loop.",
+    "Treasure alone wins nothing — bring a payoff (a big X spell, Marionette Master, etc.) to spend it on.",
+    "You discard your whole hand to run the loop — that is the real cost.",
+    "Storm-Kiln Artist is in Commander precons (Outlaws of Thunder Junction Commander, Tarkir: Dragonstorm Commander, Secrets of Strixhaven Commander); its cheapest printing IS the Secrets of Strixhaven Commander precon one — check your collection before you buy. Chain of Smog has only ever had two printings and was never in a precon."
+   ],
+   "color_identity": [
+    "B",
+    "R"
+   ],
+   "combo_type": "infinite",
+   "episode": 29,
+   "id": "storm-kiln-artist-chain-of-smog",
+   "loop_steps": [
+    "With Storm-Kiln Artist on the battlefield, cast Chain of Smog targeting yourself — magecraft creates a Treasure token.",
+    "On resolution, discard up to two cards, then choose to copy Chain of Smog, keeping yourself as the target.",
+    "Each copy triggers magecraft — another Treasure. An empty hand still lets you choose to copy, so the copies keep coming after your hand is gone.",
+    "Repeat forever — infinite Treasure, one per copy."
+   ],
+   "outcome": "Infinite Treasure: Chain of Smog copies itself targeting you, and each copy triggers Storm-Kiln Artist's magecraft. The Treasure alone wins nothing; pair it with a payoff to spend it on.",
+   "payoff_class": "treasures",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/d/a/da7ae8e0-cb6b-4386-8a30-9527d1af9be5.jpg?1783903773",
+     "finish": "nonfoil",
+     "name": "Storm-Kiln Artist",
+     "oracle_id": "a145ff8c-5812-4bcb-bd16-9839dc25121d",
+     "oracle_text": "This creature gets +1/+0 for each artifact you control.\nMagecraft — Whenever you cast or copy an instant or sorcery spell, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+     "price": 1.9,
+     "printing": "SOC #255",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/a/5/a56d9468-9d33-48e3-b41c-942653669b1a.jpg?1783921151",
+     "finish": "nonfoil",
+     "name": "Chain of Smog",
+     "oracle_id": "ea14c26b-bf2f-48b4-b879-6e63069ded1f",
+     "oracle_text": "Target player discards two cards. That player may copy this spell and may choose a new target for that copy.",
+     "price": 3.35,
+     "printing": "PLST #ONS-132",
+     "role": "spark"
+    }
+   ],
+   "prerequisites": [
+    "Storm-Kiln Artist on the battlefield",
+    "Chain of Smog in hand",
+    "6 mana to cast both pieces ({3}{R} + {1}{B})"
+   ],
+   "slug": "storm-kiln-artist-chain-of-smog",
+   "title": "Storm-Kiln Artist + Chain of Smog",
+   "total_from_scratch": 5.25,
+   "verified_date": "2026-11-24",
+   "reel_url": "https://www.instagram.com/reel/DgJu48yPV3O/"
+  },
+  {
+   "caveats": [
+    "It costs 8 mana every turn — 6 to recast Thopter Assembly, 2 for Time Sieve (the Sieve stays on the field, only tapped).",
+    "One stray Thopter at upkeep breaks the trigger ('no Thopters other than this creature') — Assembly stays on the field and makes nothing.",
+    "Infinite extra turns deck you if you can't find a win before your library runs out.",
+    "Thopter Assembly is in Commander precons (Commander 2018, March of the Machine Commander); its cheapest printing IS the Commander 2018 precon one — check your collection before you buy. Time Sieve has only ever had four printings and was never in a precon."
+   ],
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "combo_type": "infinite",
+   "episode": 30,
+   "id": "time-sieve-thopter-assembly",
+   "loop_steps": [
+    "With Thopter Assembly on the battlefield, your upkeep trigger fires (you control no Thopters other than Assembly) — it returns to your hand and five 1/1 colorless Thopter artifact creature tokens arrive.",
+    "Tap Time Sieve and sacrifice the five Thopters — take an extra turn after this one.",
+    "Recast Thopter Assembly for 6. At the next upkeep it bounces and makes five more Thopters.",
+    "Sac them to the Sieve for another extra turn. Repeat forever — infinite extra turns."
+   ],
+   "outcome": "Infinite extra turns: Thopter Assembly's upkeep trigger makes five Thopter tokens each turn, and Time Sieve sacrifices them for an extra turn. You need 8 mana a turn and a win before you deck yourself.",
+   "payoff_class": "extra_turns",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/c/6/c620e565-f5e1-467c-a1d1-8d05228b2f37.jpg?1783942436",
+     "finish": "nonfoil",
+     "name": "Time Sieve",
+     "oracle_id": "3da5977a-36d4-4f32-ab9b-8b93809d818d",
+     "oracle_text": "{T}, Sacrifice five artifacts: Take an extra turn after this one.",
+     "price": 7.78,
+     "printing": "ARB #31",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/b/7/b743c4d6-8bf6-4250-a9c0-d85b0d38572d.jpg?1783934256",
+     "finish": "nonfoil",
+     "name": "Thopter Assembly",
+     "oracle_id": "007c110d-4364-41e5-a8bc-6ac05ecbbd00",
+     "oracle_text": "Flying\nAt the beginning of your upkeep, if you control no Thopters other than this creature, return this creature to its owner's hand and create five 1/1 colorless Thopter artifact creature tokens with flying.",
+     "price": 0.3,
+     "printing": "C18 #226",
+     "role": "spark"
+    }
+   ],
+   "prerequisites": [
+    "Thopter Assembly on the battlefield",
+    "Time Sieve in hand",
+    "8 mana to cast both pieces ({U}{B} + {6})"
+   ],
+   "slug": "time-sieve-thopter-assembly",
+   "title": "Time Sieve + Thopter Assembly",
+   "total_from_scratch": 8.08,
+   "verified_date": "2026-11-24",
+   "reel_url": "https://www.instagram.com/reel/DgPeQZ3pqIB/"
+  },
+  {
+   "caveats": [
+    "It costs 11 mana to cast all three pieces ({4}{W}{W} + {G}{W} + {3}).",
+    "Blasting Station needs a turn on the field before its first tap (summoning sickness) — after that it untaps itself every lap.",
+    "Exile in response to Saffi's delayed return trigger or Sun Titan's enter-the-battlefield trigger stops the loop; graveyard exile breaks it.",
+    "The damage comes one point at a time, so you need a legal target each lap.",
+    "Sun Titan is in Commander precons (Commander 2014, Landing Party, Dungeons of Death); its cheapest printing IS the Commander 2014 precon one — check your collection before you buy. Saffi Eriksdotter has only ever had two printings and Blasting Station three, and neither was ever in a precon."
+   ],
+   "color_identity": [
+    "G",
+    "W"
+   ],
+   "combo_type": "infinite",
+   "episode": 31,
+   "id": "saffi-eriksdotter-sun-titan-blasting-station",
+   "loop_steps": [
+    "Sacrifice Saffi Eriksdotter targeting Sun Titan — her delayed trigger is armed: when the Titan is put into your graveyard this turn, it returns to the battlefield.",
+    "Sacrifice Sun Titan to Blasting Station — it deals 1 damage to any target. The Titan dies, and Saffi's delayed trigger returns it to the battlefield.",
+    "Sun Titan enters — its trigger returns Saffi Eriksdotter (mana value 2) from your graveyard to the battlefield, and Blasting Station untaps on the creature entering.",
+    "Repeat forever — infinite damage, one point per lap, aimed anywhere."
+   ],
+   "outcome": "Infinite damage: Saffi Eriksdotter and Sun Titan keep returning each other while Blasting Station turns every lap into 1 damage. It costs 11 mana to set up, and the Station untaps itself on every Titan re-entry.",
+   "payoff_class": "damage",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/b/e/be5f45bb-de82-4e64-a9c3-e8bac5d4fa75.jpg?1783938854",
+     "finish": "nonfoil",
+     "name": "Sun Titan",
+     "oracle_id": "b2e950fb-cb7e-40a0-a311-5bbdd0477b29",
+     "oracle_text": "Vigilance\nWhenever this creature enters or attacks, you may return target permanent card with mana value 3 or less from your graveyard to the battlefield.",
+     "price": 0.27,
+     "printing": "C14 #91",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/4/1/4176dda4-ec5c-4734-bb48-0876304aa219.jpg?1783927758",
+     "finish": "nonfoil",
+     "name": "Saffi Eriksdotter",
+     "oracle_id": "84ba3e2c-ea96-470b-92c6-b937dc87549b",
+     "oracle_text": "Sacrifice Saffi Eriksdotter: When target creature is put into your graveyard this turn, return that card to the battlefield.",
+     "price": 1.17,
+     "printing": "TSR #260",
+     "role": "spark"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/f/2/f28263e6-ee21-415e-b633-377af6f40d5b.jpg?1793024676",
+     "finish": "nonfoil",
+     "name": "Blasting Station",
+     "oracle_id": "3a38d2d1-c4ff-4088-b1df-5feb9602ee2e",
+     "oracle_text": "{T}, Sacrifice a creature: This artifact deals 1 damage to any target.\nWhenever a creature enters, you may untap this artifact.",
+     "price": 6.9,
+     "printing": "PLST #5DN-107",
+     "role": "enabler"
+    }
+   ],
+   "prerequisites": [
+    "Sun Titan, Saffi Eriksdotter, and Blasting Station on the battlefield",
+    "Blasting Station on the battlefield since your turn began — its tap ability can't fire the turn it lands",
+    "11 mana to cast all three pieces ({4}{W}{W} + {G}{W} + {3})"
+   ],
+   "slug": "saffi-eriksdotter-sun-titan-blasting-station",
+   "title": "Saffi Eriksdotter + Sun Titan + Blasting Station",
+   "total_from_scratch": 8.34,
+   "verified_date": "2026-11-26",
+   "reel_url": "https://www.instagram.com/reel/DgOFUoKuXkE/"
+  },
+  {
+   "caveats": [
+    "It costs 11 mana to cast all three pieces ({4}{U} + {1}{U}{U} + {3}) before the first lap.",
+    "The mana is colorless only — you still need a sink to win with it.",
+    "Minn's trigger is a \"may,\" so you can stop whenever you want — no forced loop.",
+    "If the Illusion gets exiled (or otherwise leaves without dying), Minn's trigger never fires and the loop stops.",
+    "Minn is in Commander precons (Forgotten Realms Commander — Dungeons of Death); her cheapest printing IS the AFC precon one, and she has only ever had two printings, both in that set — check your collection before you buy. Meloku has only ever had three printings and Ashnod's Altar twelve, and neither was ever in a precon."
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "combo_type": "infinite",
+   "episode": 32,
+   "id": "meloku-the-clouded-mirror-minn-wily-illusionist-ashnods-altar",
+   "loop_steps": [
+    "Pay {1} and return a land you control to its owner's hand — Meloku the Clouded Mirror creates a 1/1 blue Illusion creature token with flying.",
+    "Sacrifice the Illusion to Ashnod's Altar — add {C}{C}. The Illusion dies.",
+    "Minn, Wily Illusionist's trigger fires — you may put a permanent card with mana value less than or equal to the Illusion's power (1) from your hand onto the battlefield. The land you just returned (mana value 0) goes right back.",
+    "Repeat forever — net +{C} per lap, infinite colorless mana."
+   ],
+   "outcome": "Infinite colorless mana: Meloku the Clouded Mirror turns a returned land into a 1/1 blue Illusion, Ashnod's Altar turns the Illusion into {C}{C}, and Minn, Wily Illusionist's death trigger puts the land back. It costs 11 mana to set up, and the mana is colorless only — bring a sink.",
+   "payoff_class": "mana",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/6/0/60b9db96-a6ab-454b-99a7-910ef77560d7.jpg?1783928719",
+     "finish": "nonfoil",
+     "name": "Meloku the Clouded Mirror",
+     "oracle_id": "3b96b8c3-b9c8-4712-a3b1-243a67cc013a",
+     "oracle_text": "Flying\n{1}, Return a land you control to its owner's hand: Create a 1/1 blue Illusion creature token with flying.",
+     "price": 0.67,
+     "printing": "CMR #399",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/4/e/4eec1d87-1007-44a1-a45d-0623816de681.jpg?1783926254",
+     "finish": "nonfoil",
+     "name": "Minn, Wily Illusionist",
+     "oracle_id": "d4212d44-d6a0-4c5b-9c54-bc90f36828dd",
+     "oracle_text": "Whenever you draw your second card each turn, create a 1/1 blue Illusion creature token with \"This token gets +1/+0 for each other Illusion you control.\"\nWhenever an Illusion you control dies, you may put a permanent card with mana value less than or equal to that creature's power from your hand onto the battlefield.",
+     "price": 10.33,
+     "printing": "AFC #16",
+     "role": "spark"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/e/a/eab611c3-3a24-4033-864f-084b71317320.jpg?1783946884",
+     "finish": "nonfoil",
+     "name": "Ashnod's Altar",
+     "oracle_id": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+     "oracle_text": "Sacrifice a creature: Add {C}{C}.",
+     "price": 12.86,
+     "printing": "5ED #349",
+     "role": "enabler"
+    }
+   ],
+   "prerequisites": [
+    "Meloku the Clouded Mirror, Minn, Wily Illusionist, and Ashnod's Altar on the battlefield",
+    "A land you control to return to your hand each lap",
+    "11 mana to cast all three pieces ({4}{U} + {1}{U}{U} + {3})"
+   ],
+   "slug": "meloku-the-clouded-mirror-minn-wily-illusionist-ashnods-altar",
+   "title": "Meloku the Clouded Mirror + Minn, Wily Illusionist + Ashnod's Altar",
+   "total_from_scratch": 23.86,
+   "verified_date": "2026-11-28",
+   "reel_url": "https://www.instagram.com/reel/DgTX64FPuLl/"
+  },
+  {
+   "caveats": [
+    "It costs 10 mana to cast all three pieces ({2}{B} + {3}{B} + {3}) before the first lap.",
+    "The mana is colorless plus Treasure tokens — you still need a sink to win with it.",
+    "Ozox, the Clattering King must stay in your graveyard when he dies — if he is your commander, do not move him to the command zone, or Jumblebones' trigger cannot return him to your hand.",
+    "If Ozox is exiled from your graveyard in response to Jumblebones' trigger, or Jumblebones is exiled instead of dying, the loop stops.",
+    "Pitiless Plunderer is in Commander precons (Final Fantasy Commander, The Lost Caverns of Ixalan Commander, Fallout); his cheapest printing IS the FIC precon one — check your collection before you buy. Ozox has only ever had one printing and Ashnod's Altar twelve, and neither was ever in a precon."
+   ],
+   "color_identity": [
+    "B"
+   ],
+   "combo_type": "infinite",
+   "episode": 33,
+   "id": "ozox-the-clattering-king-pitiless-plunderer-ashnods-altar",
+   "loop_steps": [
+    "Sacrifice Ozox, the Clattering King to Ashnod's Altar — add {C}{C}. Ozox dies, creating Jumblebones, a legendary 2/1 black Skeleton creature token, and Pitiless Plunderer creates a Treasure token.",
+    "Sacrifice Jumblebones to Ashnod's Altar — add {C}{C}. Jumblebones leaves the battlefield, returning Ozox, the Clattering King from your graveyard to your hand, and Pitiless Plunderer creates a Treasure token.",
+    "Cast Ozox, the Clattering King from your hand for {2}{B} — pay {2} with the Altar mana and crack a Treasure token for {B}.",
+    "Repeat forever — net +{C}{C} and +1 Treasure token per lap, infinite colorless mana and infinite Treasure tokens."
+   ],
+   "outcome": "Infinite colorless mana and infinite Treasure tokens: Ozox, the Clattering King dies to Ashnod's Altar and returns as Jumblebones, Pitiless Plunderer turns every death into a Treasure, and the Altar's mana plus a cracked Treasure recasts Ozox. It costs 10 mana to set up, and the mana is colorless plus Treasures — bring a sink.",
+   "payoff_class": "mana",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/0/2/02cf5079-9da8-470d-8eea-00d6aac68d04.jpg?1783908856",
+     "finish": "nonfoil",
+     "name": "Ozox, the Clattering King",
+     "oracle_id": "04e575d1-f843-4330-972f-e77b264073e0",
+     "oracle_text": "Ozox can't block.\nWhen Ozox dies, create Jumblebones, a legendary 2/1 black Skeleton creature token with \"Jumblebones can't block\" and \"When Jumblebones leaves the battlefield, return target card named Ozox, the Clattering King from your graveyard to your hand.\"",
+     "price": 0.32,
+     "printing": "J25 #44",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/8/b/8ba8b02a-8a05-40cd-8b83-51fd0cc0a7a5.jpg?1783906270",
+     "finish": "nonfoil",
+     "name": "Pitiless Plunderer",
+     "oracle_id": "a784481f-eccb-4112-bb38-04a659319660",
+     "oracle_text": "Whenever another creature you control dies, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+     "price": 3.23,
+     "printing": "FIC #281",
+     "role": "spark"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/d/5/d5e1a75e-1369-4f28-bb7d-e7ea2e6087e9.jpg?1783947356",
+     "finish": "nonfoil",
+     "name": "Ashnod's Altar",
+     "oracle_id": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+     "oracle_text": "Sacrifice a creature: Add {C}{C}.",
+     "price": 12.52,
+     "printing": "CHR #92",
+     "role": "enabler"
+    }
+   ],
+   "prerequisites": [
+    "Ozox, the Clattering King, Pitiless Plunderer, and Ashnod's Altar on the battlefield",
+    "10 mana to cast all three pieces ({2}{B} + {3}{B} + {3})",
+    "Ozox, the Clattering King must go to your graveyard when he dies — not the command zone, even if he is your commander"
+   ],
+   "slug": "ozox-the-clattering-king-pitiless-plunderer-ashnods-altar",
+   "title": "Ozox, the Clattering King + Pitiless Plunderer + Ashnod's Altar",
+   "total_from_scratch": 16.07,
+   "verified_date": "2026-11-30",
+   "reel_url": "https://www.instagram.com/reel/DgYXfy6uoO5/"
+  },
+  {
+   "caveats": [
+    "It costs 12 mana to set up — 8 to cast all three pieces ({2}{R}{R} + {2} + {1}{R}) plus {4} to equip Thornbite Staff — and Krenko, Mob Boss must be ready (not summoning sick) before the first lap.",
+    "Krenko, Mob Boss is a Goblin Warrior, not a Shaman, so Thornbite Staff does NOT attach itself when he enters — the {4} equip must be paid.",
+    "Removal of any piece, or stopping the Goblin tokens from dying, breaks the loop.",
+    "The damage comes one point at a time, so it needs a target each lap.",
+    "Goblin Bombardment is in a Commander precon (Commander 2013), though its cheapest printing is the List one (PLST #DDN-24) — check your collection before you buy. Krenko, Mob Boss has been printed eleven times and Thornbite Staff twice, and neither was ever in a precon."
+   ],
+   "color_identity": [
+    "R"
+   ],
+   "combo_type": "infinite",
+   "episode": 34,
+   "id": "krenko-mob-boss-thornbite-staff-goblin-bombardment",
+   "loop_steps": [
+    "Tap a ready Krenko, Mob Boss with Thornbite Staff attached — create X 1/1 red Goblin creature tokens, where X is the number of Goblins you control (Krenko counts himself, so at least one).",
+    "Sacrifice a Goblin token to Goblin Bombardment, dealing 1 damage to any target. The token dies, so Thornbite Staff untaps Krenko, Mob Boss.",
+    "Let the damage resolve, then repeat forever — infinite damage, one point at a time."
+   ],
+   "outcome": "Infinite damage: Krenko, Mob Boss makes Goblins, Goblin Bombardment turns each one into 1 damage, and Thornbite Staff untaps Krenko every time a creature dies. It costs 12 mana to set up, and Krenko is a Goblin Warrior — not a Shaman — so the Staff does not attach itself and the {4} equip must be paid.",
+   "payoff_class": "combat_damage",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/5/a/5a04a833-0ccf-4f59-9d94-2018e2f220e0.jpg?1783939125",
+     "finish": "nonfoil",
+     "name": "Krenko, Mob Boss",
+     "oracle_id": "68418069-f615-40ef-ae0d-764192acae00",
+     "oracle_text": "{T}: Create X 1/1 red Goblin creature tokens, where X is the number of Goblins you control.",
+     "price": 2.39,
+     "printing": "DDN #15",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/c/9/c925965e-3788-4abb-b671-1b61ece27895.jpg?1783910589",
+     "finish": "nonfoil",
+     "name": "Thornbite Staff",
+     "oracle_id": "dae4815e-9025-4993-ab46-52a3f1a7219e",
+     "oracle_text": "Equipped creature has \"{2}, {T}: This creature deals 1 damage to any target\" and \"Whenever a creature dies, untap this creature.\"\nWhenever a Shaman creature enters, you may attach this Equipment to it.\nEquip {4}",
+     "price": 13.61,
+     "printing": "MB2 #99",
+     "role": "spark"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/6/3/636cfc66-f1df-4c2e-b94e-dc621c6c289e.jpg?1783932375",
+     "finish": "nonfoil",
+     "name": "Goblin Bombardment",
+     "oracle_id": "edad60c6-80de-4033-af1b-a703ac332983",
+     "oracle_text": "Sacrifice a creature: This enchantment deals 1 damage to any target.",
+     "price": 1.54,
+     "printing": "PLST #DDN-24",
+     "role": "enabler"
+    }
+   ],
+   "prerequisites": [
+    "Krenko, Mob Boss, Thornbite Staff, and Goblin Bombardment on the battlefield",
+    "12 mana to set up — 8 to cast all three pieces ({2}{R}{R} + {2} + {1}{R}) plus {4} to equip Thornbite Staff",
+    "Krenko, Mob Boss must be ready (not summoning sick), with Thornbite Staff attached"
+   ],
+   "slug": "krenko-mob-boss-thornbite-staff-goblin-bombardment",
+   "title": "Krenko, Mob Boss + Thornbite Staff + Goblin Bombardment",
+   "total_from_scratch": 17.54,
+   "verified_date": "2026-12-01",
+   "reel_url": "https://www.instagram.com/reel/DgcALb1pgd2/"
+  },
+  {
+   "caveats": [
+    "It costs 5 mana to set up — {2}{U} for Freed from the Real plus {1}{G} for Voyaging Satyr — plus Simic Growth Chamber as a land drop.",
+    "Simic Growth Chamber enters tapped, and when it enters you return a land you control to its owner's hand — have another land out first.",
+    "Voyaging Satyr must be ready (not summoning sick) before the first lap.",
+    "Mana alone doesn't win the game — you need a sink or an X-spell to spend it on.",
+    "Removal of any piece breaks the loop.",
+    "Simic Growth Chamber is in fourteen Commander precons, though its cheapest printing is the Clue Edition one (CLU #247) — check your collection before you buy. Freed from the Real has been printed four times and Voyaging Satyr twice, and neither was ever in a precon."
+   ],
+   "color_identity": [
+    "U",
+    "G"
+   ],
+   "combo_type": "infinite",
+   "episode": 35,
+   "id": "freed-from-the-real-voyaging-satyr-simic-growth-chamber",
+   "loop_steps": [
+    "Tap Simic Growth Chamber for {G}{U}.",
+    "Pay {U} with Freed from the Real to untap Voyaging Satyr.",
+    "Tap Voyaging Satyr to untap Simic Growth Chamber.",
+    "Repeat — net +{G} every lap: infinite green mana."
+   ],
+   "outcome": "Infinite green mana: Simic Growth Chamber taps for green and blue, Freed from the Real untaps Voyaging Satyr for one blue, and the Satyr untaps the Chamber — net +1 green every lap. It costs 5 mana to set up, the Chamber enters tapped and bounces a land, and the mana needs somewhere to go.",
+   "payoff_class": "mana",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/9/2/92f8b669-cfb1-4a07-80c6-a2e372c04c6e.jpg?1783912503",
+     "finish": "nonfoil",
+     "name": "Simic Growth Chamber",
+     "oracle_id": "046f5783-cc7b-416a-8cf6-2bcef9c2cc1a",
+     "oracle_text": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {G}{U}.",
+     "price": 0.23,
+     "printing": "CLU #247",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/1/5/155ae6c0-5085-45f1-ba9f-508d501fee2c.jpg?1783939736",
+     "finish": "nonfoil",
+     "name": "Voyaging Satyr",
+     "oracle_id": "bce18f34-848e-4dd2-9a38-6084c0695f78",
+     "oracle_text": "{T}: Untap target land.",
+     "price": 0.19,
+     "printing": "THS #182",
+     "role": "spark"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/a/b/abda88df-68df-4f70-bd23-578c5b374390.jpg?1783910381",
+     "finish": "nonfoil",
+     "name": "Freed from the Real",
+     "oracle_id": "03d32ace-dd99-48c6-bcae-9b915d041aef",
+     "oracle_text": "Enchant creature\n{U}: Tap enchanted creature.\n{U}: Untap enchanted creature.",
+     "price": 5.24,
+     "printing": "PLST #SOK-38",
+     "role": "enabler"
+    }
+   ],
+   "prerequisites": [
+    "Simic Growth Chamber, Voyaging Satyr, and Freed from the Real on the battlefield",
+    "5 mana to set up — {2}{U} for Freed from the Real plus {1}{G} for Voyaging Satyr, plus Simic Growth Chamber as a land drop",
+    "Another land on the battlefield for the Chamber to bounce when it enters",
+    "Voyaging Satyr must be ready (not summoning sick)"
+   ],
+   "slug": "freed-from-the-real-voyaging-satyr-simic-growth-chamber",
+   "title": "Freed from the Real + Voyaging Satyr + Simic Growth Chamber",
+   "total_from_scratch": 5.66,
+   "verified_date": "2026-12-03",
+   "reel_url": "https://www.instagram.com/reel/Dgf2EBwT8SP/"
+  },
+  {
+   "caveats": [
+    "It costs 7 mana to set up — {2}{U}{U} for Naru Meha, Master Wizard plus {2}{U} for Ghostly Flicker — and you need a second permanent to target alongside Naru Meha.",
+    "The copy is mandatory — you cannot decline to copy the Flicker — but you may choose new targets for the copy, so aim a copy at two other permanents to stop the loop.",
+    "Flickers alone win nothing — you need an ETB payoff (Impact Tremors, Purphoros, Altar of the Brood) to turn the flickers into a win.",
+    "Removal of Naru Meha in response, or countering the original Ghostly Flicker, breaks the loop.",
+    "Naru Meha is in the Prismari Performance Commander precon (Commander 2021) and its cheapest printing is the precon one (C21 #124) — check your collection before you buy. Ghostly Flicker is in the Phantom Premonition Commander precon (Kaldheim Commander); its cheapest printing is the List printing of that card (PLST #KHC-39)."
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "combo_type": "infinite",
+   "episode": 36,
+   "id": "naru-meha-master-wizard-ghostly-flicker",
+   "loop_steps": [
+    "Cast Ghostly Flicker targeting Naru Meha, Master Wizard and one other permanent you control.",
+    "While Ghostly Flicker is on the stack, cast Naru Meha, Master Wizard (flash).",
+    "Naru Meha enters — her trigger copies the Ghostly Flicker still on the stack. You may choose new targets for the copy.",
+    "The copy resolves, exiling Naru Meha and the other target, then returning them to the battlefield.",
+    "Naru Meha re-enters and triggers again, copying the original Ghostly Flicker again.",
+    "Repeat — infinite flickers, one per lap."
+   ],
+   "outcome": "Infinite flickers: Ghostly Flicker exiles Naru Meha and another permanent you control, then returns them; Naru Meha's enter trigger copies the Flicker still on the stack, so each lap flickers her back and copies again. It costs 7 mana to set up, needs a second permanent to target, and the flickers need an ETB payoff to become a win.",
+   "payoff_class": "etb",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/c/f/cf44910a-4e24-4e36-a58e-ae7f463db368.jpg?1783927563",
+     "finish": "nonfoil",
+     "name": "Naru Meha, Master Wizard",
+     "oracle_id": "562c9c68-e5a7-45ab-b098-5b649d165ff5",
+     "oracle_text": "Flash\nWhen Naru Meha enters, copy target instant or sorcery spell you control. You may choose new targets for the copy.\nOther Wizards you control get +1/+1.",
+     "price": 1.06,
+     "printing": "C21 #124",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/d/c/dc143ba3-2a58-4980-9fa0-a05a9e9ed082.jpg?1783915697",
+     "finish": "nonfoil",
+     "name": "Ghostly Flicker",
+     "oracle_id": "ad0070db-6454-41cb-861f-8f5b8fc2a3b8",
+     "oracle_text": "Exile two target artifacts, creatures, and/or lands you control, then return those cards to the battlefield under your control.",
+     "price": 1.11,
+     "printing": "PLST #KHC-39",
+     "role": "spark"
+    }
+   ],
+   "prerequisites": [
+    "Ghostly Flicker and Naru Meha, Master Wizard in hand",
+    "7 mana to set up — {2}{U}{U} for Naru Meha plus {2}{U} for Ghostly Flicker",
+    "A second permanent you control to target alongside Naru Meha",
+    "An ETB payoff to turn the flickers into a win"
+   ],
+   "slug": "naru-meha-master-wizard-ghostly-flicker",
+   "title": "Naru Meha, Master Wizard + Ghostly Flicker",
+   "total_from_scratch": 2.17,
+   "verified_date": "2026-12-05",
+   "reel_url": "https://www.instagram.com/reel/Dglj5ivOeCi/"
   }
  ]
 }
