@@ -2149,6 +2149,62 @@
    "total_from_scratch": 2.17,
    "verified_date": "2026-12-05",
    "reel_url": "https://www.instagram.com/reel/Dglj5ivOeCi/"
+  },
+  {
+   "caveats": [
+    "It costs 5 mana to cast the pair — {1}{U}{U} for Grand Architect plus {2} for Pili-Pala — plus {U} to turn Pili-Pala blue.",
+    "Pili-Pala's untap ability ({2}, {Q}) needs it under your control since the turn began (or haste) — the loop cannot start the turn Pili-Pala lands.",
+    "The {C}{C} from Grand Architect can only be spent on artifact spells or abilities of artifacts — here it pays exactly for Pili-Pala's untap, so nothing is wasted.",
+    "The blue paint lasts only until end of turn — re-pay {U} each turn you want to loop. Removing either creature stops the loop.",
+    "Neither piece has a Commander precon printing — Grand Architect (2XM, PLST, SOM) and Pili-Pala (PLST, SHM) were both verified precon-clean by whole-set check on Dec 5 and Dec 6, 2026."
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "combo_type": "infinite",
+   "episode": 37,
+   "id": "grand-architect-pili-pala",
+   "loop_steps": [
+    "Cast Grand Architect ({1}{U}{U}) and Pili-Pala ({2}) — 5 mana for the pair.",
+    "Pay {U}: Pili-Pala becomes blue until end of turn (it is an artifact creature, so it is a legal target).",
+    "Tap Pili-Pala with Grand Architect's ability: add {C}{C}, spendable only on artifact spells or abilities of artifacts.",
+    "Spend the {C}{C} on Pili-Pala's own untap ability ({2}, {Q}): it untaps and adds one mana of any color.",
+    "Pili-Pala is untapped again — repeat from step 3. Net +1 mana of any color per lap."
+   ],
+   "outcome": "Infinite mana of any color: Grand Architect turns Pili-Pala blue and taps it for {C}{C}; that restricted mana pays exactly for Pili-Pala's own untap ability, which untaps it and adds one mana of any color. Each lap nets +1 mana of any color. It costs 5 mana to cast the pair plus {U} for the paint, and Pili-Pala needs a turn under your control (or haste) before its untap ability works.",
+   "payoff_class": "mana",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/a/3/a386d7ae-2533-461d-ada7-e75548533771.jpg?1783931280",
+     "finish": "foil",
+     "name": "Grand Architect",
+     "oracle_id": "7af1d7f9-058a-4ccb-96b7-fc391b615c09",
+     "oracle_text": "Other blue creatures you control get +1/+1.\n{U}: Target artifact creature becomes blue until end of turn.\nTap an untapped blue creature you control: Add {C}{C}. Spend this mana only to cast artifact spells or activate abilities of artifacts.",
+     "price": 0.93,
+     "printing": "PLST #SOM-33",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/4/8/4892c152-1f4a-4616-8e7f-0ca4911e621a.jpg?1783942710",
+     "finish": "nonfoil",
+     "name": "Pili-Pala",
+     "oracle_id": "ad97333e-733c-402f-8ca3-e836c96b843c",
+     "oracle_text": "Flying\n{2}, {Q}: Add one mana of any color. ({Q} is the untap symbol.)",
+     "price": 3.39,
+     "printing": "SHM #258",
+     "role": "spark"
+    }
+   ],
+   "prerequisites": [
+    "Grand Architect and Pili-Pala on the battlefield",
+    "5 mana to cast the pair, plus {U} to turn Pili-Pala blue",
+    "Pili-Pala under your control since the turn began (or haste)"
+   ],
+   "reel_url": "https://www.instagram.com/reel/DgoR37-PN7e/",
+   "slug": "grand-architect-pili-pala",
+   "title": "Grand Architect + Pili-Pala",
+   "total_from_scratch": 4.32,
+   "verified_date": "2026-12-06"
   }
  ]
 }
