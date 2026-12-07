@@ -2205,6 +2205,70 @@
    "title": "Grand Architect + Pili-Pala",
    "total_from_scratch": 4.32,
    "verified_date": "2026-12-06"
-  }
+  },
+ {
+  "caveats": [
+   "All three pieces must be on the battlefield — it costs 7 mana to cast the trio ({1}{R} for Magda, {4} for Clock of Omens, {1} for Universal Automaton).",
+   "No haste is needed: Clock of Omens taps the Automaton as part of its own cost, and summoning sickness only blocks a creature's own tap-symbol abilities and attacking — the loop can start the turn the Automaton lands.",
+   "The Treasures alone win nothing — the kill is whatever artifacts and Dragons Magda tutors onto the battlefield, five Treasures at a time.",
+   "Removing Magda or the Universal Automaton stops the loop; the Clock by itself does nothing.",
+   "None of the three pieces has a Commander precon printing — Magda (KHM, PKHM, PLST, SLD), Clock of Omens (5DN, M13, PLST), and Universal Automaton (H1R, J22, MH1, PLST) were all verified precon-clean by whole-set check on Dec 6, 2026."
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "combo_type": "infinite",
+  "episode": 38,
+  "id": "magda-brazen-outlaw-clock-of-omens-universal-automaton",
+  "loop_steps": [
+   "With Magda, Brazen Outlaw, Clock of Omens, and Universal Automaton on the battlefield, activate Clock of Omens: tap the Automaton and the Clock itself (two untapped artifacts you control) to untap the Automaton.",
+   "The Automaton became tapped — and as a changeling it is a Dwarf — so Magda's trigger creates a Treasure token (untapped).",
+   "Repeat: each lap nets +1 Treasure (later laps can tap a Treasure as the second artifact; tapping it does not sacrifice it).",
+   "Sacrifice five Treasures to Magda's tutor ability — it has no tap symbol, so it can be activated repeatedly, even the turn she lands — to put every artifact and Dragon in the deck onto the battlefield."
+  ],
+  "outcome": "Infinite Treasure tokens: Clock of Omens taps Universal Automaton (a changeling, so a Dwarf) plus itself to untap the Automaton, and each time the Automaton becomes tapped Magda creates a Treasure. Net +1 Treasure per lap, created untapped. Magda then sacrifices five Treasures at a time to tutor every artifact and Dragon in the library onto the battlefield. It costs 7 mana to cast the trio, and no haste is needed because the Clock does the tapping.",
+  "payoff_class": "tokens",
+  "pieces": [
+   {
+    "art": "https://cards.scryfall.io/art_crop/front/0/7/079e6263-e54c-4899-a336-5315909b9322.jpg?1783928229",
+    "finish": "nonfoil",
+    "name": "Magda, Brazen Outlaw",
+    "oracle_id": "3d268e48-3004-4384-bf52-e63243fb5e02",
+    "oracle_text": "Other Dwarves you control get +1/+0.\nWhenever a Dwarf you control becomes tapped, create a Treasure token.\nSacrifice five Treasures: Search your library for an artifact or Dragon card, put that card onto the battlefield, then shuffle.",
+    "price": 6.34,
+    "printing": "KHM #142",
+    "role": "engine"
+   },
+   {
+    "art": "https://cards.scryfall.io/art_crop/front/5/3/53c682e2-c90f-4f4b-9010-00b099e85518.jpg?1783933069",
+    "finish": "nonfoil",
+    "name": "Universal Automaton",
+    "oracle_id": "d50b1d2e-1825-432a-ab73-068fdc356f50",
+    "oracle_text": "Changeling (This card is every creature type.)",
+    "price": 0.55,
+    "printing": "MH1 #235",
+    "role": "spark"
+   },
+   {
+    "art": "https://cards.scryfall.io/art_crop/front/5/b/5b087992-9c30-4434-acb3-a12ee6f207b3.jpg?1783940471",
+    "finish": "nonfoil",
+    "name": "Clock of Omens",
+    "oracle_id": "5d0f4665-aa10-4251-b590-129b59274fb3",
+    "oracle_text": "Tap two untapped artifacts you control: Untap target artifact.",
+    "price": 3.34,
+    "printing": "M13 #202",
+    "role": "enabler"
+   }
+  ],
+  "prerequisites": [
+   "Magda, Brazen Outlaw, Clock of Omens, and Universal Automaton on the battlefield",
+   "7 mana to cast the trio"
+  ],
+  "reel_url": "https://www.instagram.com/reel/Dgp_s0mJpPK/",
+  "slug": "magda-brazen-outlaw-clock-of-omens-universal-automaton",
+  "title": "Magda, Brazen Outlaw + Clock of Omens + Universal Automaton",
+  "total_from_scratch": 10.23,
+  "verified_date": "2026-12-06"
+ }
  ]
 }
