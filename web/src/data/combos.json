@@ -2269,6 +2269,60 @@
   "title": "Magda, Brazen Outlaw + Clock of Omens + Universal Automaton",
   "total_from_scratch": 10.23,
   "verified_date": "2026-12-06"
+ },
+ {
+  "caveats": [
+   "The loop is bounded by your library: with about 85 cards left it deals about 85 damage total — that kills one or two players, but it does NOT burn a full 40-life pod by itself. You win with the full hand it draws you.",
+   "Niv-Mizzet's pings must hit an opponent — Curiosity only draws when the enchanted creature deals damage to an opponent. Pinging a creature or yourself draws nothing.",
+   "Curiosity's draw is a 'may,' so the loop can be stopped at will before you deck yourself.",
+   "Niv-Mizzet, Parun has one Commander-set printing (OTC, Outlaws of Thunder Junction Commander #235) — a reprint in a precon product line, not a precon original; he debuted in Guilds of Ravnica and the GRN printing is the cheapest. Curiosity has no Commander-set printings (verified whole-set Dec 8, 2026)."
+  ],
+  "color_identity": [
+   "U",
+   "R"
+  ],
+  "combo_type": "infinite",
+  "episode": 39,
+  "id": "niv-mizzet-parun-curiosity",
+  "loop_steps": [
+   "With Niv-Mizzet, Parun enchanted by Curiosity, draw a card — Niv-Mizzet deals 1 damage to any target. Point it at an opponent.",
+   "Curiosity triggers: the enchanted creature dealt damage to an opponent, so you may draw a card.",
+   "Repeat: each draw is another ping, each ping another draw — bounded by the cards left in your library, and stoppable at any time because the draw is a 'may'."
+  ],
+  "outcome": "Draw your whole deck, one ping at a time: every card you draw makes Niv-Mizzet, Parun deal 1 damage, and Curiosity turns each point of damage to an opponent into another draw. Total damage roughly equals the cards left in your library (~85), which kills one or two players — the win is the full hand it draws you. It costs 7 mana to cast the pair.",
+  "payoff_class": "combat_damage",
+  "pieces": [
+   {
+    "art": "https://cards.scryfall.io/art_crop/front/6/f/6f3d2dc5-7b9d-4af6-9f3b-4de90fbf63c9.jpg?1783934125",
+    "finish": "nonfoil",
+    "name": "Niv-Mizzet, Parun",
+    "oracle_id": "33666a98-812f-4892-9f8d-33e0cbecc340",
+    "oracle_text": "This spell can't be countered.\nFlying\nWhenever you draw a card, Niv-Mizzet deals 1 damage to any target.\nWhenever a player casts an instant or sorcery spell, you draw a card.",
+    "price": 4.71,
+    "printing": "GRN #192",
+    "role": "engine"
+   },
+   {
+    "art": "https://cards.scryfall.io/art_crop/front/5/6/566ac9ab-f62f-4bc9-bb5b-8f8c7e397e0a.jpg?1783909989",
+    "finish": "nonfoil",
+    "name": "Curiosity",
+    "oracle_id": "223fa044-d387-4884-bf4e-75f1b61c6a46",
+    "oracle_text": "Enchant creature\nWhenever enchanted creature deals damage to an opponent, you may draw a card.",
+    "price": 0.52,
+    "printing": "PLST #8ED-72",
+    "role": "spark"
+   }
+  ],
+  "prerequisites": [
+   "Niv-Mizzet, Parun on the battlefield enchanted by Curiosity",
+   "7 mana to cast the pair",
+   "A card draw to start the loop"
+  ],
+  "reel_url": "https://www.instagram.com/reel/Dgsr9-9vibw/",
+  "slug": "niv-mizzet-parun-curiosity",
+  "title": "Niv-Mizzet, Parun + Curiosity",
+  "total_from_scratch": 5.23,
+  "verified_date": "2026-12-08"
  }
  ]
 }
