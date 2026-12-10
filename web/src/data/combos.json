@@ -2323,6 +2323,70 @@
   "title": "Niv-Mizzet, Parun + Curiosity",
   "total_from_scratch": 5.23,
   "verified_date": "2026-12-08"
+ },
+ {
+  "caveats": [
+   "Korvold's draw is not a 'may' — every lap of the loop pulls a card, so the loop runs until you stop sacrificing (or deck yourself). Stop in time: the win is the full hand, or commander damage from the unbounded flying Korvold.",
+   "The loop needs one creature to sacrifice to start; Korvold's own enters/attacks trigger ('sacrifice another permanent') can start the chain.",
+   "Korvold, Fae-Cursed King debuted as the face of the Throne of Eldraine Brawl deck Faerie Schemes (ELD #329) and has one Commander-set printing (EOC, Edge of Eternities Commander) — his cheapest printing is a The List reprint of that EOC card. He is a Brawl precon face card, not a Commander precon original. Animation Module and Thermopod have no Commander-set printings (verified whole-set Dec 10, 2026)."
+  ],
+  "color_identity": [
+   "B",
+   "R",
+   "G"
+  ],
+  "combo_type": "infinite",
+  "episode": 40,
+  "id": "korvold-fae-cursed-king-animation-module-thermopod",
+  "loop_steps": [
+   "Sacrifice a Servo to Thermopod: add {R}.",
+   "Korvold triggers — put a +1/+1 counter on Korvold and draw a card.",
+   "The counter triggers Animation Module: pay {1} (the {R} from Thermopod covers the generic cost) to create a fresh 1/1 Servo. Repeat — +1 card and +1 counter per lap, mana-neutral."
+  ],
+  "outcome": "Infinite card draw and an arbitrarily large flying commander: every sacrificed Servo becomes a card drawn and a +1/+1 counter on Korvold, and Animation Module rebuilds the Servo with the {R} Thermopod made. Win with the drawn deck or commander damage. It costs 11 mana to cast the trio.",
+  "payoff_class": "counters_sac",
+  "pieces": [
+   {
+    "art": "https://cards.scryfall.io/art_crop/front/d/b/db6630f0-3626-47f9-ba02-a77f83aa5b13.jpg?1787680371",
+    "finish": "nonfoil",
+    "name": "Korvold, Fae-Cursed King",
+    "oracle_id": "9ae669dd-7e60-4649-b96e-35da28be641a",
+    "oracle_text": "Flying\nWhenever Korvold enters or attacks, sacrifice another permanent.\nWhenever you sacrifice a permanent, put a +1/+1 counter on Korvold and draw a card.",
+    "price": 0.42,
+    "printing": "PLST #EOC-120",
+    "role": "engine"
+   },
+   {
+    "art": "https://cards.scryfall.io/art_crop/front/3/4/34bdc973-db45-46a6-ac48-ce88fb59920a.jpg?1783937163",
+    "finish": "nonfoil",
+    "name": "Animation Module",
+    "oracle_id": "af42079b-a3c0-448c-9bb2-b915252e87a9",
+    "oracle_text": "Whenever one or more +1/+1 counters are put on a permanent you control, you may pay {1}. If you do, create a 1/1 colorless Servo artifact creature token.\n{3}, {T}: Choose a counter on target permanent or player. Give that permanent or player another counter of that kind.",
+    "price": 2.54,
+    "printing": "KLD #194",
+    "role": "spark"
+   },
+   {
+    "art": "https://cards.scryfall.io/art_crop/front/c/b/cbc8f73d-b188-44ce-823e-b0cf20a4c50c.jpg?1783910230",
+    "finish": "nonfoil",
+    "name": "Thermopod",
+    "oracle_id": "c886fa01-bcee-4c73-9c46-2328711fc4f0",
+    "oracle_text": "{S}: This creature gains haste until end of turn. ({S} can be paid with one mana from a snow source.)\nSacrifice a creature: Add {R}.",
+    "price": 0.26,
+    "printing": "PLST #CSP-100",
+    "role": "enabler"
+   }
+  ],
+  "prerequisites": [
+   "Korvold, Fae-Cursed King, Animation Module, and Thermopod on the battlefield",
+   "11 mana to cast the trio",
+   "One creature to sacrifice to start the loop"
+  ],
+  "reel_url": "https://www.instagram.com/reel/DgyFSdvplRu/",
+  "slug": "korvold-fae-cursed-king-animation-module-thermopod",
+  "title": "Korvold, Fae-Cursed King + Animation Module + Thermopod",
+  "total_from_scratch": 3.22,
+  "verified_date": "2026-12-10"
  }
  ]
 }
