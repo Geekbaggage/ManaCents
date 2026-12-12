@@ -2206,187 +2206,259 @@
    "total_from_scratch": 4.32,
    "verified_date": "2026-12-06"
   },
- {
-  "caveats": [
-   "All three pieces must be on the battlefield — it costs 7 mana to cast the trio ({1}{R} for Magda, {4} for Clock of Omens, {1} for Universal Automaton).",
-   "No haste is needed: Clock of Omens taps the Automaton as part of its own cost, and summoning sickness only blocks a creature's own tap-symbol abilities and attacking — the loop can start the turn the Automaton lands.",
-   "The Treasures alone win nothing — the kill is whatever artifacts and Dragons Magda tutors onto the battlefield, five Treasures at a time.",
-   "Removing Magda or the Universal Automaton stops the loop; the Clock by itself does nothing.",
-   "None of the three pieces has a Commander precon printing — Magda (KHM, PKHM, PLST, SLD), Clock of Omens (5DN, M13, PLST), and Universal Automaton (H1R, J22, MH1, PLST) were all verified precon-clean by whole-set check on Dec 6, 2026."
-  ],
-  "color_identity": [
-   "R"
-  ],
-  "combo_type": "infinite",
-  "episode": 38,
-  "id": "magda-brazen-outlaw-clock-of-omens-universal-automaton",
-  "loop_steps": [
-   "With Magda, Brazen Outlaw, Clock of Omens, and Universal Automaton on the battlefield, activate Clock of Omens: tap the Automaton and the Clock itself (two untapped artifacts you control) to untap the Automaton.",
-   "The Automaton became tapped — and as a changeling it is a Dwarf — so Magda's trigger creates a Treasure token (untapped).",
-   "Repeat: each lap nets +1 Treasure (later laps can tap a Treasure as the second artifact; tapping it does not sacrifice it).",
-   "Sacrifice five Treasures to Magda's tutor ability — it has no tap symbol, so it can be activated repeatedly, even the turn she lands — to put every artifact and Dragon in the deck onto the battlefield."
-  ],
-  "outcome": "Infinite Treasure tokens: Clock of Omens taps Universal Automaton (a changeling, so a Dwarf) plus itself to untap the Automaton, and each time the Automaton becomes tapped Magda creates a Treasure. Net +1 Treasure per lap, created untapped. Magda then sacrifices five Treasures at a time to tutor every artifact and Dragon in the library onto the battlefield. It costs 7 mana to cast the trio, and no haste is needed because the Clock does the tapping.",
-  "payoff_class": "tokens",
-  "pieces": [
-   {
-    "art": "https://cards.scryfall.io/art_crop/front/0/7/079e6263-e54c-4899-a336-5315909b9322.jpg?1783928229",
-    "finish": "nonfoil",
-    "name": "Magda, Brazen Outlaw",
-    "oracle_id": "3d268e48-3004-4384-bf52-e63243fb5e02",
-    "oracle_text": "Other Dwarves you control get +1/+0.\nWhenever a Dwarf you control becomes tapped, create a Treasure token.\nSacrifice five Treasures: Search your library for an artifact or Dragon card, put that card onto the battlefield, then shuffle.",
-    "price": 6.34,
-    "printing": "KHM #142",
-    "role": "engine"
-   },
-   {
-    "art": "https://cards.scryfall.io/art_crop/front/5/3/53c682e2-c90f-4f4b-9010-00b099e85518.jpg?1783933069",
-    "finish": "nonfoil",
-    "name": "Universal Automaton",
-    "oracle_id": "d50b1d2e-1825-432a-ab73-068fdc356f50",
-    "oracle_text": "Changeling (This card is every creature type.)",
-    "price": 0.55,
-    "printing": "MH1 #235",
-    "role": "spark"
-   },
-   {
-    "art": "https://cards.scryfall.io/art_crop/front/5/b/5b087992-9c30-4434-acb3-a12ee6f207b3.jpg?1783940471",
-    "finish": "nonfoil",
-    "name": "Clock of Omens",
-    "oracle_id": "5d0f4665-aa10-4251-b590-129b59274fb3",
-    "oracle_text": "Tap two untapped artifacts you control: Untap target artifact.",
-    "price": 3.34,
-    "printing": "M13 #202",
-    "role": "enabler"
-   }
-  ],
-  "prerequisites": [
-   "Magda, Brazen Outlaw, Clock of Omens, and Universal Automaton on the battlefield",
-   "7 mana to cast the trio"
-  ],
-  "reel_url": "https://www.instagram.com/reel/Dgp_s0mJpPK/",
-  "slug": "magda-brazen-outlaw-clock-of-omens-universal-automaton",
-  "title": "Magda, Brazen Outlaw + Clock of Omens + Universal Automaton",
-  "total_from_scratch": 10.23,
-  "verified_date": "2026-12-06"
- },
- {
-  "caveats": [
-   "The loop is bounded by your library: with about 85 cards left it deals about 85 damage total — that kills one or two players, but it does NOT burn a full 40-life pod by itself. You win with the full hand it draws you.",
-   "Niv-Mizzet's pings must hit an opponent — Curiosity only draws when the enchanted creature deals damage to an opponent. Pinging a creature or yourself draws nothing.",
-   "Curiosity's draw is a 'may,' so the loop can be stopped at will before you deck yourself.",
-   "Niv-Mizzet, Parun has one Commander-set printing (OTC, Outlaws of Thunder Junction Commander #235) — a reprint in a precon product line, not a precon original; he debuted in Guilds of Ravnica and the GRN printing is the cheapest. Curiosity has no Commander-set printings (verified whole-set Dec 8, 2026)."
-  ],
-  "color_identity": [
-   "U",
-   "R"
-  ],
-  "combo_type": "infinite",
-  "episode": 39,
-  "id": "niv-mizzet-parun-curiosity",
-  "loop_steps": [
-   "With Niv-Mizzet, Parun enchanted by Curiosity, draw a card — Niv-Mizzet deals 1 damage to any target. Point it at an opponent.",
-   "Curiosity triggers: the enchanted creature dealt damage to an opponent, so you may draw a card.",
-   "Repeat: each draw is another ping, each ping another draw — bounded by the cards left in your library, and stoppable at any time because the draw is a 'may'."
-  ],
-  "outcome": "Draw your whole deck, one ping at a time: every card you draw makes Niv-Mizzet, Parun deal 1 damage, and Curiosity turns each point of damage to an opponent into another draw. Total damage roughly equals the cards left in your library (~85), which kills one or two players — the win is the full hand it draws you. It costs 7 mana to cast the pair.",
-  "payoff_class": "combat_damage",
-  "pieces": [
-   {
-    "art": "https://cards.scryfall.io/art_crop/front/6/f/6f3d2dc5-7b9d-4af6-9f3b-4de90fbf63c9.jpg?1783934125",
-    "finish": "nonfoil",
-    "name": "Niv-Mizzet, Parun",
-    "oracle_id": "33666a98-812f-4892-9f8d-33e0cbecc340",
-    "oracle_text": "This spell can't be countered.\nFlying\nWhenever you draw a card, Niv-Mizzet deals 1 damage to any target.\nWhenever a player casts an instant or sorcery spell, you draw a card.",
-    "price": 4.71,
-    "printing": "GRN #192",
-    "role": "engine"
-   },
-   {
-    "art": "https://cards.scryfall.io/art_crop/front/5/6/566ac9ab-f62f-4bc9-bb5b-8f8c7e397e0a.jpg?1783909989",
-    "finish": "nonfoil",
-    "name": "Curiosity",
-    "oracle_id": "223fa044-d387-4884-bf4e-75f1b61c6a46",
-    "oracle_text": "Enchant creature\nWhenever enchanted creature deals damage to an opponent, you may draw a card.",
-    "price": 0.52,
-    "printing": "PLST #8ED-72",
-    "role": "spark"
-   }
-  ],
-  "prerequisites": [
-   "Niv-Mizzet, Parun on the battlefield enchanted by Curiosity",
-   "7 mana to cast the pair",
-   "A card draw to start the loop"
-  ],
-  "reel_url": "https://www.instagram.com/reel/Dgsr9-9vibw/",
-  "slug": "niv-mizzet-parun-curiosity",
-  "title": "Niv-Mizzet, Parun + Curiosity",
-  "total_from_scratch": 5.23,
-  "verified_date": "2026-12-08"
- },
- {
-  "caveats": [
-   "Korvold's draw is not a 'may' — every lap of the loop pulls a card, so the loop runs until you stop sacrificing (or deck yourself). Stop in time: the win is the full hand, or commander damage from the unbounded flying Korvold.",
-   "The loop needs one creature to sacrifice to start; Korvold's own enters/attacks trigger ('sacrifice another permanent') can start the chain.",
-   "Korvold, Fae-Cursed King debuted as the face of the Throne of Eldraine Brawl deck Faerie Schemes (ELD #329) and has one Commander-set printing (EOC, Edge of Eternities Commander) — his cheapest printing is a The List reprint of that EOC card. He is a Brawl precon face card, not a Commander precon original. Animation Module and Thermopod have no Commander-set printings (verified whole-set Dec 10, 2026)."
-  ],
-  "color_identity": [
-   "B",
-   "R",
-   "G"
-  ],
-  "combo_type": "infinite",
-  "episode": 40,
-  "id": "korvold-fae-cursed-king-animation-module-thermopod",
-  "loop_steps": [
-   "Sacrifice a Servo to Thermopod: add {R}.",
-   "Korvold triggers — put a +1/+1 counter on Korvold and draw a card.",
-   "The counter triggers Animation Module: pay {1} (the {R} from Thermopod covers the generic cost) to create a fresh 1/1 Servo. Repeat — +1 card and +1 counter per lap, mana-neutral."
-  ],
-  "outcome": "Infinite card draw and an arbitrarily large flying commander: every sacrificed Servo becomes a card drawn and a +1/+1 counter on Korvold, and Animation Module rebuilds the Servo with the {R} Thermopod made. Win with the drawn deck or commander damage. It costs 11 mana to cast the trio.",
-  "payoff_class": "counters_sac",
-  "pieces": [
-   {
-    "art": "https://cards.scryfall.io/art_crop/front/d/b/db6630f0-3626-47f9-ba02-a77f83aa5b13.jpg?1787680371",
-    "finish": "nonfoil",
-    "name": "Korvold, Fae-Cursed King",
-    "oracle_id": "9ae669dd-7e60-4649-b96e-35da28be641a",
-    "oracle_text": "Flying\nWhenever Korvold enters or attacks, sacrifice another permanent.\nWhenever you sacrifice a permanent, put a +1/+1 counter on Korvold and draw a card.",
-    "price": 0.42,
-    "printing": "PLST #EOC-120",
-    "role": "engine"
-   },
-   {
-    "art": "https://cards.scryfall.io/art_crop/front/3/4/34bdc973-db45-46a6-ac48-ce88fb59920a.jpg?1783937163",
-    "finish": "nonfoil",
-    "name": "Animation Module",
-    "oracle_id": "af42079b-a3c0-448c-9bb2-b915252e87a9",
-    "oracle_text": "Whenever one or more +1/+1 counters are put on a permanent you control, you may pay {1}. If you do, create a 1/1 colorless Servo artifact creature token.\n{3}, {T}: Choose a counter on target permanent or player. Give that permanent or player another counter of that kind.",
-    "price": 2.54,
-    "printing": "KLD #194",
-    "role": "spark"
-   },
-   {
-    "art": "https://cards.scryfall.io/art_crop/front/c/b/cbc8f73d-b188-44ce-823e-b0cf20a4c50c.jpg?1783910230",
-    "finish": "nonfoil",
-    "name": "Thermopod",
-    "oracle_id": "c886fa01-bcee-4c73-9c46-2328711fc4f0",
-    "oracle_text": "{S}: This creature gains haste until end of turn. ({S} can be paid with one mana from a snow source.)\nSacrifice a creature: Add {R}.",
-    "price": 0.26,
-    "printing": "PLST #CSP-100",
-    "role": "enabler"
-   }
-  ],
-  "prerequisites": [
-   "Korvold, Fae-Cursed King, Animation Module, and Thermopod on the battlefield",
-   "11 mana to cast the trio",
-   "One creature to sacrifice to start the loop"
-  ],
-  "reel_url": "https://www.instagram.com/reel/DgyFSdvplRu/",
-  "slug": "korvold-fae-cursed-king-animation-module-thermopod",
-  "title": "Korvold, Fae-Cursed King + Animation Module + Thermopod",
-  "total_from_scratch": 3.22,
-  "verified_date": "2026-12-10"
- }
+  {
+   "caveats": [
+    "All three pieces must be on the battlefield — it costs 7 mana to cast the trio ({1}{R} for Magda, {4} for Clock of Omens, {1} for Universal Automaton).",
+    "No haste is needed: Clock of Omens taps the Automaton as part of its own cost, and summoning sickness only blocks a creature's own tap-symbol abilities and attacking — the loop can start the turn the Automaton lands.",
+    "The Treasures alone win nothing — the kill is whatever artifacts and Dragons Magda tutors onto the battlefield, five Treasures at a time.",
+    "Removing Magda or the Universal Automaton stops the loop; the Clock by itself does nothing.",
+    "None of the three pieces has a Commander precon printing — Magda (KHM, PKHM, PLST, SLD), Clock of Omens (5DN, M13, PLST), and Universal Automaton (H1R, J22, MH1, PLST) were all verified precon-clean by whole-set check on Dec 6, 2026."
+   ],
+   "color_identity": [
+    "R"
+   ],
+   "combo_type": "infinite",
+   "episode": 38,
+   "id": "magda-brazen-outlaw-clock-of-omens-universal-automaton",
+   "loop_steps": [
+    "With Magda, Brazen Outlaw, Clock of Omens, and Universal Automaton on the battlefield, activate Clock of Omens: tap the Automaton and the Clock itself (two untapped artifacts you control) to untap the Automaton.",
+    "The Automaton became tapped — and as a changeling it is a Dwarf — so Magda's trigger creates a Treasure token (untapped).",
+    "Repeat: each lap nets +1 Treasure (later laps can tap a Treasure as the second artifact; tapping it does not sacrifice it).",
+    "Sacrifice five Treasures to Magda's tutor ability — it has no tap symbol, so it can be activated repeatedly, even the turn she lands — to put every artifact and Dragon in the deck onto the battlefield."
+   ],
+   "outcome": "Infinite Treasure tokens: Clock of Omens taps Universal Automaton (a changeling, so a Dwarf) plus itself to untap the Automaton, and each time the Automaton becomes tapped Magda creates a Treasure. Net +1 Treasure per lap, created untapped. Magda then sacrifices five Treasures at a time to tutor every artifact and Dragon in the library onto the battlefield. It costs 7 mana to cast the trio, and no haste is needed because the Clock does the tapping.",
+   "payoff_class": "tokens",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/0/7/079e6263-e54c-4899-a336-5315909b9322.jpg?1783928229",
+     "finish": "nonfoil",
+     "name": "Magda, Brazen Outlaw",
+     "oracle_id": "3d268e48-3004-4384-bf52-e63243fb5e02",
+     "oracle_text": "Other Dwarves you control get +1/+0.\nWhenever a Dwarf you control becomes tapped, create a Treasure token.\nSacrifice five Treasures: Search your library for an artifact or Dragon card, put that card onto the battlefield, then shuffle.",
+     "price": 6.34,
+     "printing": "KHM #142",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/5/3/53c682e2-c90f-4f4b-9010-00b099e85518.jpg?1783933069",
+     "finish": "nonfoil",
+     "name": "Universal Automaton",
+     "oracle_id": "d50b1d2e-1825-432a-ab73-068fdc356f50",
+     "oracle_text": "Changeling (This card is every creature type.)",
+     "price": 0.55,
+     "printing": "MH1 #235",
+     "role": "spark"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/5/b/5b087992-9c30-4434-acb3-a12ee6f207b3.jpg?1783940471",
+     "finish": "nonfoil",
+     "name": "Clock of Omens",
+     "oracle_id": "5d0f4665-aa10-4251-b590-129b59274fb3",
+     "oracle_text": "Tap two untapped artifacts you control: Untap target artifact.",
+     "price": 3.34,
+     "printing": "M13 #202",
+     "role": "enabler"
+    }
+   ],
+   "prerequisites": [
+    "Magda, Brazen Outlaw, Clock of Omens, and Universal Automaton on the battlefield",
+    "7 mana to cast the trio"
+   ],
+   "reel_url": "https://www.instagram.com/reel/Dgp_s0mJpPK/",
+   "slug": "magda-brazen-outlaw-clock-of-omens-universal-automaton",
+   "title": "Magda, Brazen Outlaw + Clock of Omens + Universal Automaton",
+   "total_from_scratch": 10.23,
+   "verified_date": "2026-12-06"
+  },
+  {
+   "caveats": [
+    "The loop is bounded by your library: with about 85 cards left it deals about 85 damage total — that kills one or two players, but it does NOT burn a full 40-life pod by itself. You win with the full hand it draws you.",
+    "Niv-Mizzet's pings must hit an opponent — Curiosity only draws when the enchanted creature deals damage to an opponent. Pinging a creature or yourself draws nothing.",
+    "Curiosity's draw is a 'may,' so the loop can be stopped at will before you deck yourself.",
+    "Niv-Mizzet, Parun has one Commander-set printing (OTC, Outlaws of Thunder Junction Commander #235) — a reprint in a precon product line, not a precon original; he debuted in Guilds of Ravnica and the GRN printing is the cheapest. Curiosity has no Commander-set printings (verified whole-set Dec 8, 2026)."
+   ],
+   "color_identity": [
+    "U",
+    "R"
+   ],
+   "combo_type": "infinite",
+   "episode": 39,
+   "id": "niv-mizzet-parun-curiosity",
+   "loop_steps": [
+    "With Niv-Mizzet, Parun enchanted by Curiosity, draw a card — Niv-Mizzet deals 1 damage to any target. Point it at an opponent.",
+    "Curiosity triggers: the enchanted creature dealt damage to an opponent, so you may draw a card.",
+    "Repeat: each draw is another ping, each ping another draw — bounded by the cards left in your library, and stoppable at any time because the draw is a 'may'."
+   ],
+   "outcome": "Draw your whole deck, one ping at a time: every card you draw makes Niv-Mizzet, Parun deal 1 damage, and Curiosity turns each point of damage to an opponent into another draw. Total damage roughly equals the cards left in your library (~85), which kills one or two players — the win is the full hand it draws you. It costs 7 mana to cast the pair.",
+   "payoff_class": "combat_damage",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/6/f/6f3d2dc5-7b9d-4af6-9f3b-4de90fbf63c9.jpg?1783934125",
+     "finish": "nonfoil",
+     "name": "Niv-Mizzet, Parun",
+     "oracle_id": "33666a98-812f-4892-9f8d-33e0cbecc340",
+     "oracle_text": "This spell can't be countered.\nFlying\nWhenever you draw a card, Niv-Mizzet deals 1 damage to any target.\nWhenever a player casts an instant or sorcery spell, you draw a card.",
+     "price": 4.71,
+     "printing": "GRN #192",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/5/6/566ac9ab-f62f-4bc9-bb5b-8f8c7e397e0a.jpg?1783909989",
+     "finish": "nonfoil",
+     "name": "Curiosity",
+     "oracle_id": "223fa044-d387-4884-bf4e-75f1b61c6a46",
+     "oracle_text": "Enchant creature\nWhenever enchanted creature deals damage to an opponent, you may draw a card.",
+     "price": 0.52,
+     "printing": "PLST #8ED-72",
+     "role": "spark"
+    }
+   ],
+   "prerequisites": [
+    "Niv-Mizzet, Parun on the battlefield enchanted by Curiosity",
+    "7 mana to cast the pair",
+    "A card draw to start the loop"
+   ],
+   "reel_url": "https://www.instagram.com/reel/Dgsr9-9vibw/",
+   "slug": "niv-mizzet-parun-curiosity",
+   "title": "Niv-Mizzet, Parun + Curiosity",
+   "total_from_scratch": 5.23,
+   "verified_date": "2026-12-08"
+  },
+  {
+   "caveats": [
+    "Korvold's draw is not a 'may' — every lap of the loop pulls a card, so the loop runs until you stop sacrificing (or deck yourself). Stop in time: the win is the full hand, or commander damage from the unbounded flying Korvold.",
+    "The loop needs one creature to sacrifice to start; Korvold's own enters/attacks trigger ('sacrifice another permanent') can start the chain.",
+    "Korvold, Fae-Cursed King debuted as the face of the Throne of Eldraine Brawl deck Faerie Schemes (ELD #329) and has one Commander-set printing (EOC, Edge of Eternities Commander) — his cheapest printing is a The List reprint of that EOC card. He is a Brawl precon face card, not a Commander precon original. Animation Module and Thermopod have no Commander-set printings (verified whole-set Dec 10, 2026)."
+   ],
+   "color_identity": [
+    "B",
+    "R",
+    "G"
+   ],
+   "combo_type": "infinite",
+   "episode": 40,
+   "id": "korvold-fae-cursed-king-animation-module-thermopod",
+   "loop_steps": [
+    "Sacrifice a Servo to Thermopod: add {R}.",
+    "Korvold triggers — put a +1/+1 counter on Korvold and draw a card.",
+    "The counter triggers Animation Module: pay {1} (the {R} from Thermopod covers the generic cost) to create a fresh 1/1 Servo. Repeat — +1 card and +1 counter per lap, mana-neutral."
+   ],
+   "outcome": "Infinite card draw and an arbitrarily large flying commander: every sacrificed Servo becomes a card drawn and a +1/+1 counter on Korvold, and Animation Module rebuilds the Servo with the {R} Thermopod made. Win with the drawn deck or commander damage. It costs 11 mana to cast the trio.",
+   "payoff_class": "counters_sac",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/d/b/db6630f0-3626-47f9-ba02-a77f83aa5b13.jpg?1787680371",
+     "finish": "nonfoil",
+     "name": "Korvold, Fae-Cursed King",
+     "oracle_id": "9ae669dd-7e60-4649-b96e-35da28be641a",
+     "oracle_text": "Flying\nWhenever Korvold enters or attacks, sacrifice another permanent.\nWhenever you sacrifice a permanent, put a +1/+1 counter on Korvold and draw a card.",
+     "price": 0.42,
+     "printing": "PLST #EOC-120",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/3/4/34bdc973-db45-46a6-ac48-ce88fb59920a.jpg?1783937163",
+     "finish": "nonfoil",
+     "name": "Animation Module",
+     "oracle_id": "af42079b-a3c0-448c-9bb2-b915252e87a9",
+     "oracle_text": "Whenever one or more +1/+1 counters are put on a permanent you control, you may pay {1}. If you do, create a 1/1 colorless Servo artifact creature token.\n{3}, {T}: Choose a counter on target permanent or player. Give that permanent or player another counter of that kind.",
+     "price": 2.54,
+     "printing": "KLD #194",
+     "role": "spark"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/c/b/cbc8f73d-b188-44ce-823e-b0cf20a4c50c.jpg?1783910230",
+     "finish": "nonfoil",
+     "name": "Thermopod",
+     "oracle_id": "c886fa01-bcee-4c73-9c46-2328711fc4f0",
+     "oracle_text": "{S}: This creature gains haste until end of turn. ({S} can be paid with one mana from a snow source.)\nSacrifice a creature: Add {R}.",
+     "price": 0.26,
+     "printing": "PLST #CSP-100",
+     "role": "enabler"
+    }
+   ],
+   "prerequisites": [
+    "Korvold, Fae-Cursed King, Animation Module, and Thermopod on the battlefield",
+    "11 mana to cast the trio",
+    "One creature to sacrifice to start the loop"
+   ],
+   "reel_url": "https://www.instagram.com/reel/DgyFSdvplRu/",
+   "slug": "korvold-fae-cursed-king-animation-module-thermopod",
+   "title": "Korvold, Fae-Cursed King + Animation Module + Thermopod",
+   "total_from_scratch": 3.22,
+   "verified_date": "2026-12-10"
+  },
+  {
+   "caveats": [
+    "Emry can't tap the turn she lands (no haste) — she has to survive a full round before the loop starts, and infinite mana is not a win by itself: you still need a payoff to spend it on.",
+    "Krark-Clan Ironworks is $11.23 of the $12.91 total; the other three pieces together cost $1.68.",
+    "Emry, Lurker of the Loch has Commander-set printings (BRC, NEC, EOC) and her cheapest printing is the EOC precon-set one — but she debuted in Throne of Eldraine, so she is a precon-set reprint, not a precon original. Mirran Spy, Ornithopter, and Krark-Clan Ironworks have no Commander-set printings (verified whole-set Dec 11, 2026)."
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "combo_type": "infinite",
+   "episode": 41,
+   "id": "emry-lurker-of-the-loch-mirran-spy-ornithopter-krark-clan-ironworks",
+   "loop_steps": [
+    "Tap Emry: cast Ornithopter from your graveyard (it costs {0}).",
+    "Casting an artifact spell triggers Mirran Spy: untap Emry.",
+    "Sacrifice Ornithopter to Krark-Clan Ironworks: add {C}{C}. Repeat — the loop spends zero mana per lap and banks {C}{C}, for infinite colorless mana and infinite artifact casts."
+   ],
+   "outcome": "Infinite colorless mana and infinite artifact casts: every lap recasts Ornithopter for free, untaps Emry, and melts the thopter for {C}{C} — net +{C}{C} per lap, plus infinite Ornithopter enters/dies triggers. Spend the mana on any payoff or sink. It costs 10 mana to cast the four pieces (Emry's affinity usually discounts her).",
+   "payoff_class": "mana",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/c/9/c977d89a-bfd1-4e98-9d95-3e41c53dd188.jpg?1783906044",
+     "finish": "nonfoil",
+     "name": "Emry, Lurker of the Loch",
+     "oracle_id": "da3e7d3d-2ca0-40c3-9602-fca37c92f507",
+     "oracle_text": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nWhen Emry enters, mill four cards.\n{T}: Choose target artifact card in your graveyard. You may cast that card this turn. (You still pay its costs. Timing rules still apply.)",
+     "price": 1.11,
+     "printing": "EOC #71",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/5/0/50e576ad-3e03-424c-8857-88ec8898a92e.jpg?1783941389",
+     "finish": "nonfoil",
+     "name": "Mirran Spy",
+     "oracle_id": "8e5d72a1-6ae0-445d-bac7-62da3bd3a8d6",
+     "oracle_text": "Flying\nWhenever you cast an artifact spell, you may untap target creature.",
+     "price": 0.27,
+     "printing": "MBS #26",
+     "role": "spark"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/e/e/ee98e86c-ac16-4159-8982-ed14d282811a.jpg?1783939157",
+     "finish": "nonfoil",
+     "name": "Ornithopter",
+     "oracle_id": "a3a98bc9-caa0-49b7-951c-fe4e4f54e4ba",
+     "oracle_text": "Flying",
+     "price": 0.3,
+     "printing": "M15 #223",
+     "role": "enabler"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/d/4/d43f43f4-5551-4fe8-bff9-c72ad76008fa.jpg?1783910552",
+     "finish": "nonfoil",
+     "name": "Krark-Clan Ironworks",
+     "oracle_id": "68e1f7e0-a9b3-437f-8086-0c0cb85f2880",
+     "oracle_text": "Sacrifice an artifact: Add {C}{C}.",
+     "price": 11.23,
+     "printing": "MB2 #224",
+     "role": "bank"
+    }
+   ],
+   "prerequisites": [
+    "Emry, Lurker of the Loch, Mirran Spy, Ornithopter, and Krark-Clan Ironworks on the battlefield (Ornithopter can start in the graveyard)",
+    "10 mana to cast the four pieces (Emry's affinity usually discounts her)",
+    "Emry untapped — she cannot tap the turn she enters"
+   ],
+   "reel_url": "https://www.instagram.com/reel/Dg3AW0LO9yx/",
+   "slug": "emry-lurker-of-the-loch-mirran-spy-ornithopter-krark-clan-ironworks",
+   "title": "Emry, Lurker of the Loch + Mirran Spy + Ornithopter + Krark-Clan Ironworks",
+   "total_from_scratch": 12.91,
+   "verified_date": "2026-12-11"
+  }
  ]
 }
