@@ -2459,6 +2459,89 @@
    "title": "Emry, Lurker of the Loch + Mirran Spy + Ornithopter + Krark-Clan Ironworks",
    "total_from_scratch": 12.91,
    "verified_date": "2026-12-11"
+  },
+  {
+   "caveats": [
+    "The famous shortcut does NOT work: Sensei's Divining Top + a cost reducer + Jhoira alone strands the Top on top of your library after its activation, with nothing to recast it. Mystic Forge (or Bolas's Citadel, a Game Changer) is a required piece — the loop is five cards, not three.",
+    "This is the premium line: $53.50 total, and Sensei's Divining Top ($30.13) plus Aetherflux Reservoir ($19.01) are $49.14 of it. The loop is technically bounded by your library (two cards drawn per lap), but the Reservoir's life gain grows quadratically (~15 laps banks ~120 life), so the 50-life activations kill the table long before the library runs out.",
+    "Three of the five cheapest printings ARE Commander precon printings (verified whole-set Dec 11, 2026): Jhoira's cheapest is the Edge of Eternities Commander printing (she debuted in Dominaria — not a precon original; she also has a The Brothers' War Commander reprint), Mystic Forge's cheapest is the Fallout precon printing (also in Warhammer 40,000 Commander and Modern Horizons 3 Commander), and Etherium Sculptor's cheapest is the Foundations Commander printing (also in BRC, C16, C18, EOC, NEC). Sensei's Divining Top and Aetherflux Reservoir have no Commander-set printings."
+   ],
+   "color_identity": [
+    "U",
+    "R"
+   ],
+   "combo_type": "infinite",
+   "episode": 42,
+   "id": "jhoira-weatherlight-captain-senseis-divining-top-mystic-forge-etherium-sculptor-aetherflux-reservoir",
+   "loop_steps": [
+    "With Sensei's Divining Top on top of your library, cast it via Mystic Forge for {0} (Etherium Sculptor reduces its {1} cost by {1}).",
+    "Casting a historic spell (the Top is an artifact) triggers Jhoira: draw a card. Aetherflux Reservoir triggers: gain 1 life for each spell you've cast this turn.",
+    "Activate Sensei's Divining Top ({T}): draw a card, then put the Top back on top of your library. Repeat from step 1 — each lap is +1 spell cast and +2 cards drawn, and the Reservoir's life gain grows quadratically until you can pay 50 life for 50 damage, repeatedly."
+   ],
+   "outcome": "Infinite storm count and effectively your entire library drawn: every lap casts Sensei's Divining Top for free off the top of the library, drawing two cards, while Aetherflux Reservoir banks life quadratically (~n^2/2). Pay 50 life to deal 50 damage, repeatedly — the table dies long before the library runs out. It costs 15 mana to cast all five pieces.",
+   "payoff_class": "combat_damage",
+   "pieces": [
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/7/7/776f490a-2f75-4c18-8164-56bd65bb09c6.jpg?1783906028",
+     "finish": "nonfoil",
+     "name": "Jhoira, Weatherlight Captain",
+     "oracle_id": "c803b788-4213-4fab-b841-7e5bbf66088e",
+     "oracle_text": "Whenever you cast a historic spell, draw a card. (Artifacts, legendaries, and Sagas are historic.)",
+     "price": 0.5,
+     "printing": "EOC #118",
+     "role": "engine"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/f/4/f421a21a-763f-479b-bcc3-2abae29098d7.jpg?1783910550",
+     "finish": "nonfoil",
+     "name": "Sensei's Divining Top",
+     "oracle_id": "13575cf9-65c1-4861-b21e-eb2155e07766",
+     "oracle_text": "{1}: Look at the top three cards of your library, then put them back in any order.\n{T}: Draw a card, then put this artifact on top of its owner's library.",
+     "price": 30.13,
+     "printing": "MB2 #231",
+     "role": "spark"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/1/0/109a6275-331e-4696-85ea-6f7a0a0f865e.jpg?1783912343",
+     "finish": "nonfoil",
+     "name": "Mystic Forge",
+     "oracle_id": "994bc16d-fdc6-475c-96df-beeb4d5aa03e",
+     "oracle_text": "You may look at the top card of your library any time.\nYou may cast artifact spells and colorless spells from the top of your library.\n{T}, Pay 1 life: Exile the top card of your library.",
+     "price": 3.11,
+     "printing": "PIP #236",
+     "role": "enabler"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/4/3/438aca09-34c2-4dac-8008-1862109443b5.jpg?1789752903",
+     "finish": "nonfoil",
+     "name": "Etherium Sculptor",
+     "oracle_id": "96b87445-6362-4a17-91b2-cbf203fd03fd",
+     "oracle_text": "Artifact spells you cast cost {1} less to cast.",
+     "price": 0.75,
+     "printing": "FDC #62",
+     "role": "discount"
+    },
+    {
+     "art": "https://cards.scryfall.io/art_crop/front/9/6/96b6b2e1-c3e6-464c-8a13-b15deb34e862.jpg?1783937164",
+     "finish": "nonfoil",
+     "name": "Aetherflux Reservoir",
+     "oracle_id": "5f15125e-ae89-471e-b055-226a783bc7c1",
+     "oracle_text": "Whenever you cast a spell, you gain 1 life for each spell you've cast this turn.\nPay 50 life: This artifact deals 50 damage to any target.",
+     "price": 19.01,
+     "printing": "KLD #192",
+     "role": "closer"
+    }
+   ],
+   "prerequisites": [
+    "Jhoira, Weatherlight Captain, Mystic Forge, Etherium Sculptor, and Aetherflux Reservoir on the battlefield",
+    "Sensei's Divining Top on top of your library (or in hand for the first cast)",
+    "15 mana to cast all five pieces"
+   ],
+   "reel_url": "https://www.instagram.com/reel/Dg8R4q-uaM0/",
+   "slug": "jhoira-weatherlight-captain-senseis-divining-top-mystic-forge-etherium-sculptor-aetherflux-reservoir",
+   "title": "Jhoira, Weatherlight Captain + Sensei's Divining Top + Mystic Forge + Etherium Sculptor + Aetherflux Reservoir",
+   "total_from_scratch": 53.5,
+   "verified_date": "2026-12-14"
   }
  ]
 }
