@@ -2607,6 +2607,69 @@
       "title": "Leonin Relic-Warder + Animate Dead + Impact Tremors",
       "total_from_scratch": 9.12,
       "verified_date": "2026-12-12"
+    },
+    {
+      "caveats": [
+        "Reassembling Skeleton has to start in your graveyard, and you need {1}{B} once to start the first lap (with Ashnod's Altar and Pitiless Plunderer already on the battlefield). After that the loop pays for itself. The printed costs of all three pieces total 9 mana.",
+        "The Treasures do not pile up while you loop: each lap creates exactly one Treasure and spends it on the black mana, banking exactly one extra colorless mana per lap. Without Pitiless Plunderer the loop bleeds black mana and stops. The Skeleton entering tapped does not matter \u2014 it is sacrificed for mana, never asked to block.",
+        "None of the three cards is a precon original: Pitiless Plunderer debuted in Rivals of Ixalan (its cheapest printing IS the Final Fantasy Commander printing, a Commander-set printing), Reassembling Skeleton debuted in Archenemy and has Commander-set printings in Forgotten Realms Commander and Tarkir: Dragonstorm Commander (its cheapest printing is Core Set 2019, not a precon printing), and Ashnod's Altar debuted in Antiquities and has no Commander-set printings at all. Verified whole-set Dec 18, 2026."
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "combo_type": "infinite",
+      "episode": 44,
+      "id": "pitiless-plunderer-reassembling-skeleton-ashnods-altar",
+      "loop_steps": [
+        "With Ashnod's Altar and Pitiless Plunderer on the battlefield and Reassembling Skeleton in your graveyard, pay {1}{B}: Reassembling Skeleton returns to the battlefield tapped.",
+        "Sacrifice Reassembling Skeleton to Ashnod's Altar to add {C}{C}. Because a creature you control died, Pitiless Plunderer creates a Treasure token.",
+        "Sacrifice the Treasure to add {B}. The Skeleton is back in the graveyard. Each lap costs {1}{B} and produces {C}{C} plus {B} \u2014 a net of one extra colorless mana per lap. Repeat for infinite colorless mana."
+      ],
+      "outcome": "Infinite colorless mana: every lap of the loop returns Reassembling Skeleton for {1}{B}, sacrifices it to Ashnod's Altar for {C}{C}, and spends the Treasure from Pitiless Plunderer on the {B}, banking one extra colorless mana per lap. It also produces infinite death and enters-the-battlefield triggers.",
+      "payoff_class": "mana",
+      "pieces": [
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/a/3/a3d4ac21-2203-45f4-b5f2-dc186ccdbe69.jpg?1783934563",
+          "finish": "nonfoil",
+          "name": "Reassembling Skeleton",
+          "oracle_id": "9dbc3530-b278-4c8d-b2cc-a09dfac9d5e5",
+          "oracle_text": "{1}{B}: Return this card from your graveyard to the battlefield tapped.",
+          "price": 0.25,
+          "printing": "M19 #116",
+          "role": "engine"
+        },
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/e/a/eab611c3-3a24-4033-864f-084b71317320.jpg?1783946884",
+          "finish": "nonfoil",
+          "name": "Ashnod's Altar",
+          "oracle_id": "4d18bcba-a346-445e-a182-6cc30b7e066d",
+          "oracle_text": "Sacrifice a creature: Add {C}{C}.",
+          "price": 12.78,
+          "printing": "5ED #349",
+          "role": "spark"
+        },
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/8/b/8ba8b02a-8a05-40cd-8b83-51fd0cc0a7a5.jpg?1783906270",
+          "finish": "nonfoil",
+          "name": "Pitiless Plunderer",
+          "oracle_id": "a784481f-eccb-4112-bb38-04a659319660",
+          "oracle_text": "Whenever another creature you control dies, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+          "price": 3.1,
+          "printing": "FIC #281",
+          "role": "payoff"
+        }
+      ],
+      "prerequisites": [
+        "Ashnod's Altar on the battlefield",
+        "Pitiless Plunderer on the battlefield",
+        "Reassembling Skeleton in your graveyard",
+        "{1}{B} available to start the first lap"
+      ],
+      "reel_url": "https://www.instagram.com/reel/DhGyxt9PDGc/",
+      "slug": "pitiless-plunderer-reassembling-skeleton-ashnods-altar",
+      "title": "Pitiless Plunderer + Reassembling Skeleton + Ashnod's Altar",
+      "total_from_scratch": 16.13,
+      "verified_date": "2026-12-18"
     }
   ]
 }
