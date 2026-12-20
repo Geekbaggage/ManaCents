@@ -2670,6 +2670,72 @@
       "title": "Pitiless Plunderer + Reassembling Skeleton + Ashnod's Altar",
       "total_from_scratch": 16.13,
       "verified_date": "2026-12-18"
+    },
+    {
+      "caveats": [
+        "The two-card loop (Devoted Druid + Swift Reconfiguration) is $1.73. Tayam, Luminous Enigma ($2.32) is the commander and outlet, not a loop piece \u2014 $4.05 buys all three cards. Any Abzan (white-black-green) commander can run the loop; Tayam headlines because his activated ability spends the mana. Tayam's cheapest printing is the Commander 2020 FOIL at $2.32 (the nonfoil read is $3.76) \u2014 cheapest printing in any finish, per series pricing rules.",
+        "Infinite mana is not a win by itself, and Tayam is not a one-card kill: his ability costs {3} plus removing three counters from among creatures you control, mills three cards, and returns a permanent card with mana value 3 or less from your graveyard. The counters piled on Devoted Druid do NOT feed Tayam while Swift Reconfiguration makes it a Vehicle, because Tayam only removes counters from creatures \u2014 a Tayam deck feeds him with the vigilance counters he gives other creatures as they enter.",
+        "Never crew the Druid: crewing makes it a creature until end of turn, and its pile of -1/-1 counters kills it immediately. The loop also stops if either combo piece is removed \u2014 Swift Reconfiguration has to stick.",
+        "Precon notes, verified whole-set Dec 18, 2026; prices re-verified Dec 20, 2026: Swift Reconfiguration is a precon original (Neon Dynasty Commander, Buckle Up) and Tayam, Luminous Enigma is a precon original (Commander 2020, Symbiotic Swarm). Devoted Druid debuted in Shadowmoor (2008), has Commander-set printings in New Capenna Commander and Lorwyn Eclipsed Commander, but its cheapest printing is The List reprint, not a precon printing."
+      ],
+      "color_identity": [
+        "B",
+        "G",
+        "W"
+      ],
+      "combo_type": "infinite",
+      "episode": 45,
+      "id": "devoted-druid-swift-reconfiguration",
+      "loop_steps": [
+        "Cast Swift Reconfiguration on Devoted Druid. The Druid becomes a Vehicle artifact and loses all other card types, but keeps its activated abilities.",
+        "Tap Devoted Druid to add {G}. Activate its untap ability \u2014 put a -1/-1 counter on it and untap it. The counter cannot kill it: -1/-1 counters only reduce a creature's toughness, and the Druid is not a creature.",
+        "Repeat. Every lap nets one additional {G} and stacks one more harmless counter on the Druid \u2014 infinite green mana. Tayam, Luminous Enigma in the command zone turns the mana (plus counters from your small creatures) into repeated mill and recursion of permanents with mana value 3 or less."
+      ],
+      "outcome": "Infinite green mana: Devoted Druid taps for {G} and untaps for a -1/-1 counter, and Swift Reconfiguration makes it a Vehicle so the counters can never kill it. With Tayam, Luminous Enigma as commander, the mana funds repeated activations that mill three cards and return a permanent with mana value 3 or less from the graveyard.",
+      "payoff_class": "mana",
+      "pieces": [
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/e/2/e26ad2e9-fa74-4e96-b496-baa10772d814.jpg?1783910211",
+          "finish": "nonfoil",
+          "name": "Devoted Druid",
+          "oracle_id": "cb814e16-acf7-41d5-a357-1323dcc369f3",
+          "oracle_text": "{T}: Add {G}.\nPut a -1/-1 counter on this creature: Untap this creature.",
+          "price": 0.85,
+          "printing": "PLST #SHM-110",
+          "role": "engine"
+        },
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/e/0/e0dc555a-b8cd-45f8-b6af-4860c0e37e8c.jpg?1793497374",
+          "finish": "nonfoil",
+          "name": "Swift Reconfiguration",
+          "oracle_id": "5d47e820-913f-441a-a6cc-37ab3181d79a",
+          "oracle_text": "Flash\nEnchant creature or Vehicle\nEnchanted permanent is a Vehicle artifact with crew 5 and it loses all other card types. (It's not a creature unless it's crewed.)",
+          "price": 0.88,
+          "printing": "PLST #NEC-10",
+          "role": "spark"
+        },
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/0/5/05b837a2-5773-4340-87f9-b4d6a43deb27.jpg?1783931228",
+          "finish": "foil",
+          "name": "Tayam, Luminous Enigma",
+          "oracle_id": "84be8354-0bfa-4df1-868a-13197bd49191",
+          "oracle_text": "Each other creature you control enters with an additional vigilance counter on it.\n{3}, Remove three counters from among creatures you control: Mill three cards, then return a permanent card with mana value 3 or less from your graveyard to the battlefield.",
+          "price": 2.32,
+          "printing": "C20 #16",
+          "role": "payoff"
+        }
+      ],
+      "prerequisites": [
+        "Devoted Druid on the battlefield",
+        "Swift Reconfiguration enchanting Devoted Druid",
+        "Tayam, Luminous Enigma as your commander (in the command zone or on the battlefield) to cash in the mana",
+        "{W} available to cast Swift Reconfiguration"
+      ],
+      "reel_url": "https://www.instagram.com/reel/DhLutjoTQXi/",
+      "slug": "devoted-druid-swift-reconfiguration",
+      "title": "Devoted Druid + Swift Reconfiguration",
+      "total_from_scratch": 4.05,
+      "verified_date": "2026-12-20"
     }
   ]
 }
