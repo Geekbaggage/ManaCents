@@ -54,7 +54,7 @@ test("no params: full served set, cheapest first, honest meta", async () => {
   assert.equal(body.meta.total, 1235);
   assert.equal(body.meta.returned, 50);
   assert.equal(body.meta.sort, "price_asc");
-  assert.equal(body.meta.priceSnapshot, "2026-12-13");
+  assert.equal(body.meta.priceSnapshot, "2026-12-20");
   // Phase 5: Charlie's editorial sort is the ranking now (Q14); most-used
   // is still unavailable (Q3) — the note says both, plainly.
   assert.equal(body.meta.rankingSnapshot, "2026-11-07");
@@ -66,7 +66,7 @@ test("no params: full served set, cheapest first, honest meta", async () => {
   assert.equal(body.meta.heldFaceRows, 0);
   assert.equal(body.meta.heldFetchRows, 0);
   assert.equal(body.meta.faceRows, 101);
-  assert.equal(body.meta.cheapestSetTotal, 20636.50);
+  assert.equal(body.meta.cheapestSetTotal, 20725.79);
   assert.equal(body.meta.budgetTypes.length, 25);
   assert.equal(body.meta.preorderWatch.length, 7);
   assert.match(body.meta.coverageNote, /All 1,235 Commander-legal lands searchable/);
@@ -292,11 +292,11 @@ test("max_price, untapped_only, game_changer and cycle filters", async () => {
     (r) => r.status === "face_row" && r.land_drop.code === "requires_transformation"
   ));
   const gcOnly = await getOk("game_changer=include&limit=100");
-  assert.equal(gcOnly.meta.total, 7);
+  assert.equal(gcOnly.meta.total, 8);
   assert.ok(gcOnly.results.every((r) => r.game_changer));
   const noGc = await getOk("game_changer=exclude&limit=100");
   assert.ok(noGc.results.every((r) => !r.game_changer));
-  assert.equal(noGc.meta.total, 1228);
+  assert.equal(noGc.meta.total, 1227);
   const shock = await getOk("cycle=shock&limit=100");
   assert.equal(shock.meta.total, 11);
   assert.ok(shock.results.every((r) => r.cycle === "shock"));
@@ -444,7 +444,7 @@ test("best_budget: two_color_fixing ranked view — rank order, ties, unranked t
   // by actual selected price, then normalized name.
   const rank1 = ranked.filter((r) => r.budget_rank === 1);
   assert.equal(rank1.length, 10);
-  assert.equal(rank1[0].name, "Yavimaya Coast");
+  assert.equal(rank1[0].name, "Shivan Reef");
   assert.equal(rank1[0].cheapest.price, 0.25);
   const norm = (n) => n.toLowerCase().replace(/[^a-z0-9]/g, "");
   for (let i = 1; i < rank1.length; i++) {
@@ -519,37 +519,37 @@ test("best_budget: preorder separation — the 7 preorder-only cards", async () 
   // the UI can show them separately as a preorder watch list, never as
   // buy-now budget picks.
   const rows = await allRows("type=two_color_fixing&sort=best_budget");
-  // Dec 6, 2026 (carried to Dec 13): the Star Trek set RELEASED on Nov 13, so its printings are
+  // Dec 6, 2026 (carried to Dec 13, re-pinned Dec 20): the Star Trek set RELEASED on Nov 13, so its printings are
   // released printings now and are legitimately the cheapest on these rows
   // (released_at 2026-11-13 ≤ snapshot) — preorder separation holds because
   // no FUTURE-release printing is any row's cheapest. The served prices
-  // below are the Dec 13 snapshot's released prices for the 7 watch cards;
+  // below are the Dec 20 snapshot's released prices for the 7 watch cards;
   // Temple Garden's released price has since fallen under $5, so the old
   // blanket "> $5" pin no longer holds — each price is pinned exactly.
   const watchPrices = {
-    "Godless Shrine": 7.04, "Hallowed Fountain": 6.24, "Sacred Foundry": 7.01,
-    "Stomping Ground": 5.33, "Temple Garden": 5.15, "Training Center": 9.06,
-    "Watery Grave": 8.16,
+    "Godless Shrine": 6.80, "Hallowed Fountain": 5.96, "Sacred Foundry": 6.51,
+    "Stomping Ground": 5.14, "Temple Garden": 4.78, "Training Center": 8.68,
+    "Watery Grave": 7.37,
   };
   for (const name of body.meta.preorderWatch.map((w) => w.name)) {
     const row = rows.find((r) => r.name === name);
     assert.ok(row, `${name} is a member of the type view`);
     assert.equal(row.budget_rank, null, `${name} must not be ranked`);
     assert.equal(row.preorder_only_under_5, true, `${name} must carry the preorder flag`);
-    assert.equal(row.cheapest.price, watchPrices[name], `${name} served price must be the Dec 13 released price`);
+    assert.equal(row.cheapest.price, watchPrices[name], `${name} served price must be the Dec 20 released price`);
   }
   const fountain = rows.find((r) => r.name === "Hallowed Fountain");
-  assert.equal(fountain.cheapest.price, 6.24);
-  assert.equal(fountain.cheapest.printing, "ECL #265");
+  assert.equal(fountain.cheapest.price, 5.96);
+  assert.equal(fountain.cheapest.printing, "TRK #286");
 });
 
-test("max_price boundary: inclusive at the cheapest row, 1027 rows at $5", async () => {
+test("max_price boundary: inclusive at the cheapest row, 1031 rows at $5", async () => {
   const at6 = await getOk("max_price=0.06&limit=100");
   assert.equal(at6.meta.total, 4);
   const at5c = await getOk("max_price=0.05&limit=100");
-  assert.equal(at5c.meta.total, 1);
+  assert.equal(at5c.meta.total, 2);
   const at5 = await getOk("max_price=5&limit=1");
-  assert.equal(at5.meta.total, 1027);
+  assert.equal(at5.meta.total, 1031);
   assert.ok(at5.results.every((r) => r.cheapest.price <= 5));
 });
 
@@ -583,13 +583,13 @@ test("face rows via API: modal Pathway + Adventure render with face data", async
   assert.equal(aclazotz.land_drop.code, "requires_transformation");
 });
 
-test("coverage arithmetic: 1,235 served + 0 held = 1,235 legal; + 78 excluded = 1,313 cards", async () => {
+test("coverage arithmetic: 1,235 served + 0 held = 1,235 legal; + 80 excluded = 1,315 cards", async () => {
   const body = await getOk("limit=1");
   assert.equal(body.meta.servedCount + body.meta.heldCount, 1235);
-  assert.equal(body.meta.servedCount + body.meta.heldCount + body.meta.excludedCount, 1313);
+  assert.equal(body.meta.servedCount + body.meta.heldCount + body.meta.excludedCount, 1315);
   assert.equal(body.meta.servedCount, 1235);
   assert.equal(body.meta.heldCount, 0);
-  assert.equal(body.meta.excludedCount, 78);
+  assert.equal(body.meta.excludedCount, 80);
 });
 
 // ---- Search-fix + Browse-full-catalog (Nov 7): cycleCounts + paging ----
@@ -666,7 +666,7 @@ test("Fetch lands button filter: the exact request it issues shows all 10 (CEO, 
       "Verdant Catacombs", "Windswept Heath", "Wooded Foothills"].sort()
   );
   assert.equal(body.results[0].name, "Windswept Heath");
-  assert.equal(body.results[0].cheapest.price, 12.52);
+  assert.equal(body.results[0].cheapest.price, 13.05);
 });
 
 test("fetchlands fits legality at the API (corrected Nov 7): colorless CI fits every commander", async () => {
