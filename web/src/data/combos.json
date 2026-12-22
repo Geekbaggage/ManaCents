@@ -2736,6 +2736,70 @@
       "title": "Devoted Druid + Swift Reconfiguration",
       "total_from_scratch": 4.05,
       "verified_date": "2026-12-20"
+    },
+    {
+      "caveats": [
+        "Read Barrenton Medic closely: it does NOT untap when a +1/+1 counter is put on it. Its untap is an activated ability that costs a -1/-1 counter \u2014 Rosie's +1/+1 counter pays that cost because a +1/+1 counter and a -1/-1 counter on the same creature cancel each other out. The Medic untaps at its base 0/4 and never grows. Without Rosie, every untap shrinks the Medic and the fourth untap cost drops it to 0 toughness, killing it before it untaps: four tokens, no loop.",
+        "Barrenton Medic has summoning sickness the turn it enters (Presence of Gond grants a {T} ability), so the loop starts the turn after. Rosie's counter must land on the Medic \u2014 she can target any creature you control other than herself, but only a counter on the Medic pays the untap cost. The printed costs of the three pieces total 11 mana.",
+        "This is a Trostani deck, not a Rosie deck: Rosie Cotton is mono-white and Presence of Gond is green, so the line is illegal under Rosie \u2014 it only works with a green-white commander. None of the four cards is a precon original: Rosie Cotton debuted in The Lord of the Rings: Tales of Middle-earth and Barrenton Medic in Shadowmoor (neither has any Commander-set printing), Presence of Gond debuted in Shadowmoor and has Commander-set printings in Commander 2013, Commander Anthology, and Starter Commander Decks (its cheapest printing is The List, not a precon printing), and Trostani debuted in Return to Ravnica with a Commander 2019 printing (its cheapest printing is also The List). Verified whole-set Dec 18, 2026."
+      ],
+      "color_identity": [
+        "G",
+        "W"
+      ],
+      "combo_type": "infinite",
+      "episode": 46,
+      "id": "rosie-cotton-of-south-lane-barrenton-medic-presence-of-gond",
+      "loop_steps": [
+        "With Barrenton Medic enchanted by Presence of Gond and Rosie Cotton of South Lane on the battlefield, tap the Medic: it creates a 1/1 green Elf Warrior creature token.",
+        "Creating the token triggers Rosie Cotton: put a +1/+1 counter on Barrenton Medic (she can target any creature you control other than herself \u2014 it has to be the Medic).",
+        "Activate Barrenton Medic's untap ability, paying its cost: put a -1/-1 counter on it. The +1/+1 and -1/-1 counters cancel each other out, and the Medic untaps at its base 0/4. Each lap nets one Elf Warrior token with the Medic unchanged. Repeat for infinite Elf tokens \u2014 and with Trostani, Selesnya's Voice out, each Elf also gains you 1 life."
+      ],
+      "outcome": "Infinite 1/1 green Elf Warrior tokens: every lap taps Barrenton Medic for a token, Rosie Cotton answers with a +1/+1 counter, and that counter pays the Medic's -1/-1-counter untap cost (the two counters cancel), untapping it unchanged. With Trostani, Selesnya's Voice as commander on the battlefield, every Elf entering also gains you 1 life \u2014 infinite life on top of the tokens.",
+      "payoff_class": "tokens",
+      "pieces": [
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/8/8/8888e0aa-3682-4800-9c50-fff5d5c9547d.jpg?1783942770",
+          "finish": "nonfoil",
+          "name": "Barrenton Medic",
+          "oracle_id": "17661062-928c-4e33-a4f3-92ddc9d8c817",
+          "oracle_text": "{T}: Prevent the next 1 damage that would be dealt to any target this turn.\nPut a -1/-1 counter on this creature: Untap this creature.",
+          "price": 0.22,
+          "printing": "SHM #4",
+          "role": "engine"
+        },
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/7/4/74e28915-216d-45c1-a3fc-aa34120afddf.jpg?1783910177",
+          "finish": "nonfoil",
+          "name": "Presence of Gond",
+          "oracle_id": "ab42398c-f0a1-4b94-ac5f-b8768e1b4e05",
+          "oracle_text": "Enchant creature\nEnchanted creature has \"{T}: Create a 1/1 green Elf Warrior creature token.\"",
+          "price": 0.19,
+          "printing": "PLST #SHM-125",
+          "role": "spark"
+        },
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/5/a/5a56cbc2-6fc2-4443-90fe-59acd526f562.jpg?1783916148",
+          "finish": "nonfoil",
+          "name": "Rosie Cotton of South Lane",
+          "oracle_id": "168d5711-4459-440f-8de4-aabffd47c44d",
+          "oracle_text": "When Rosie Cotton enters, create a Food token. (It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\")\nWhenever you create a token, put a +1/+1 counter on target creature you control other than Rosie Cotton.",
+          "price": 0.27,
+          "printing": "LTR #440",
+          "role": "enabler"
+        }
+      ],
+      "prerequisites": [
+        "Trostani, Selesnya's Voice as your commander (the pieces only fit a green-white identity; $1.33, PLST #GK1-102 \u2014 $2.01 all-in with the pieces)",
+        "Barrenton Medic on the battlefield, enchanted by Presence of Gond",
+        "Rosie Cotton of South Lane on the battlefield",
+        "Barrenton Medic untapped and past summoning sickness (it entered on an earlier turn)"
+      ],
+      "reel_url": "https://www.instagram.com/reel/DhQlCDBvyYF/",
+      "slug": "rosie-cotton-of-south-lane-barrenton-medic-presence-of-gond",
+      "title": "Rosie Cotton of South Lane + Barrenton Medic + Presence of Gond",
+      "total_from_scratch": 0.68,
+      "verified_date": "2026-12-18"
     }
   ]
 }
