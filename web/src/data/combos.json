@@ -2800,6 +2800,60 @@
       "title": "Rosie Cotton of South Lane + Barrenton Medic + Presence of Gond",
       "total_from_scratch": 0.68,
       "verified_date": "2026-12-18"
+    },
+    {
+      "caveats": [
+        "Siona, Captain of the Pyleas is both the commander and a loop piece \u2014 the two cards ($0.77) are the entire combo, with nothing else to buy. Any Selesnya (green-white) commander can host the pair in the 99, but Siona has to be on the battlefield for the loop to run, and as the commander she is always available.",
+        "The tokens arrive with summoning sickness and no haste: they cannot attack the turn they are made. The army usually wins on the next turn's combat, or immediately with a haste or enters-the-battlefield payoff in the deck. Infinite creatures is not the same as an instant win.",
+        "Every time Shielded by Faith hops to the newest token, the creature it just left loses indestructible. The loop also stops if either card is removed \u2014 Siona and the Aura both have to stick. Shielded by Faith's re-attachment is a 'may,' so the loop is fully controllable and never forces a draw.",
+        "Precon notes, verified whole-set Dec 19, 2026: Shielded by Faith is a precon original (Commander 2015, Call the Spirits \u2014 confirmed against Wizards' official decklist); its cheapest printing is the Secrets of Strixhaven Commander reprint. Siona, Captain of the Pyleas debuted in Theros Beyond Death (2020); at the Dec 19, 2026 verification her cheapest printing was the Wilds of Eldraine Commander reprint, but as of Dec 24, 2026 her cheapest printing is the original Theros Beyond Death printing, THB #226 (tied with the WOC reprint at $0.32)."
+      ],
+      "color_identity": [
+        "G",
+        "W"
+      ],
+      "combo_type": "infinite",
+      "episode": 47,
+      "id": "siona-shielded-by-faith",
+      "loop_steps": [
+        "Cast Shielded by Faith on any creature you control (Siona herself works). The Aura becoming attached to a creature you control triggers Siona, Captain of the Pyleas: create a 1/1 white Human Soldier creature token.",
+        "The token is a creature entering the battlefield, which triggers Shielded by Faith's own ability: you may attach Shielded by Faith to that creature. Attach it to the new token.",
+        "That attachment is again an Aura you control becoming attached to a creature you control, so Siona triggers again and makes another token. Repeat \u2014 +1 Human Soldier token per lap, at no mana or card cost: infinite 1/1 Human Soldier tokens."
+      ],
+      "outcome": "Infinite 1/1 white Human Soldier creature tokens: Shielded by Faith attaches to a creature, Siona makes a Soldier, the new token lets the Aura move itself onto it, and that attachment triggers Siona again. Siona, Captain of the Pyleas is the commander, so the two cards are the whole combo.",
+      "payoff_class": "tokens",
+      "pieces": [
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/2/b/2b1d890f-7ef8-47b9-9ec8-f3884a1d09db.jpg?1783931518",
+          "finish": "nonfoil",
+          "name": "Siona, Captain of the Pyleas",
+          "oracle_id": "89e17ccf-cde7-428d-bd64-47e2f79b40d7",
+          "oracle_text": "When Siona enters, look at the top seven cards of your library. You may reveal an Aura card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.\nWhenever an Aura you control becomes attached to a creature you control, create a 1/1 white Human Soldier creature token.",
+          "price": 0.32,
+          "printing": "THB #226",
+          "role": "engine"
+        },
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/6/8/681149f2-0802-4ab7-9521-3b3c7281f55d.jpg?1783903799",
+          "finish": "nonfoil",
+          "name": "Shielded by Faith",
+          "oracle_id": "79085dea-8daa-41c0-a975-61e3e6da2e26",
+          "oracle_text": "Enchant creature\nEnchanted creature has indestructible.\nWhenever a creature enters, you may attach this Aura to that creature.",
+          "price": 0.45,
+          "printing": "SOC #172",
+          "role": "spark"
+        }
+      ],
+      "prerequisites": [
+        "Siona, Captain of the Pyleas on the battlefield (she is your commander)",
+        "Any creature you control for Shielded by Faith to enchant first (Siona herself works)",
+        "{1}{W}{W} available to cast Shielded by Faith"
+      ],
+      "reel_url": "https://www.instagram.com/reel/DhWfrZoMSvu/",
+      "slug": "siona-shielded-by-faith",
+      "title": "Siona, Captain of the Pyleas + Shielded by Faith",
+      "total_from_scratch": 0.77,
+      "verified_date": "2026-12-24"
     }
   ]
 }
