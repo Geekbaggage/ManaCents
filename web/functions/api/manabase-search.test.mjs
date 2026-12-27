@@ -54,7 +54,7 @@ test("no params: full served set, cheapest first, honest meta", async () => {
   assert.equal(body.meta.total, 1235);
   assert.equal(body.meta.returned, 50);
   assert.equal(body.meta.sort, "price_asc");
-  assert.equal(body.meta.priceSnapshot, "2026-12-20");
+  assert.equal(body.meta.priceSnapshot, "2026-12-27");
   // Phase 5: Charlie's editorial sort is the ranking now (Q14); most-used
   // is still unavailable (Q3) — the note says both, plainly.
   assert.equal(body.meta.rankingSnapshot, "2026-11-07");
@@ -66,7 +66,7 @@ test("no params: full served set, cheapest first, honest meta", async () => {
   assert.equal(body.meta.heldFaceRows, 0);
   assert.equal(body.meta.heldFetchRows, 0);
   assert.equal(body.meta.faceRows, 101);
-  assert.equal(body.meta.cheapestSetTotal, 20725.79);
+  assert.equal(body.meta.cheapestSetTotal, 20790.44);
   assert.equal(body.meta.budgetTypes.length, 25);
   assert.equal(body.meta.preorderWatch.length, 7);
   assert.match(body.meta.coverageNote, /All 1,235 Commander-legal lands searchable/);
@@ -444,8 +444,8 @@ test("best_budget: two_color_fixing ranked view — rank order, ties, unranked t
   // by actual selected price, then normalized name.
   const rank1 = ranked.filter((r) => r.budget_rank === 1);
   assert.equal(rank1.length, 10);
-  assert.equal(rank1[0].name, "Shivan Reef");
-  assert.equal(rank1[0].cheapest.price, 0.25);
+  assert.equal(rank1[0].name, "Battlefield Forge");
+  assert.equal(rank1[0].cheapest.price, 0.24);
   const norm = (n) => n.toLowerCase().replace(/[^a-z0-9]/g, "");
   for (let i = 1; i < rank1.length; i++) {
     const a = rank1[i - 1], b = rank1[i];
@@ -519,37 +519,37 @@ test("best_budget: preorder separation — the 7 preorder-only cards", async () 
   // the UI can show them separately as a preorder watch list, never as
   // buy-now budget picks.
   const rows = await allRows("type=two_color_fixing&sort=best_budget");
-  // Dec 6, 2026 (carried to Dec 13, re-pinned Dec 20): the Star Trek set RELEASED on Nov 13, so its printings are
+  // Dec 6, 2026 (carried to Dec 13, re-pinned Dec 27): the Star Trek set RELEASED on Nov 13, so its printings are
   // released printings now and are legitimately the cheapest on these rows
   // (released_at 2026-11-13 ≤ snapshot) — preorder separation holds because
   // no FUTURE-release printing is any row's cheapest. The served prices
-  // below are the Dec 20 snapshot's released prices for the 7 watch cards;
+  // below are the Dec 27 snapshot's released prices for the 7 watch cards;
   // Temple Garden's released price has since fallen under $5, so the old
   // blanket "> $5" pin no longer holds — each price is pinned exactly.
   const watchPrices = {
-    "Godless Shrine": 6.80, "Hallowed Fountain": 5.96, "Sacred Foundry": 6.51,
-    "Stomping Ground": 5.14, "Temple Garden": 4.78, "Training Center": 8.68,
-    "Watery Grave": 7.37,
+    "Godless Shrine": 7.03, "Hallowed Fountain": 6.50, "Sacred Foundry": 6.74,
+    "Stomping Ground": 5.31, "Temple Garden": 4.81, "Training Center": 10.61,
+    "Watery Grave": 7.99,
   };
   for (const name of body.meta.preorderWatch.map((w) => w.name)) {
     const row = rows.find((r) => r.name === name);
     assert.ok(row, `${name} is a member of the type view`);
     assert.equal(row.budget_rank, null, `${name} must not be ranked`);
     assert.equal(row.preorder_only_under_5, true, `${name} must carry the preorder flag`);
-    assert.equal(row.cheapest.price, watchPrices[name], `${name} served price must be the Dec 20 released price`);
+    assert.equal(row.cheapest.price, watchPrices[name], `${name} served price must be the Dec 27 released price`);
   }
   const fountain = rows.find((r) => r.name === "Hallowed Fountain");
-  assert.equal(fountain.cheapest.price, 5.96);
+  assert.equal(fountain.cheapest.price, 6.50);
   assert.equal(fountain.cheapest.printing, "TRK #286");
 });
 
-test("max_price boundary: inclusive at the cheapest row, 1031 rows at $5", async () => {
+test("max_price boundary: inclusive at the cheapest row, 1029 rows at $5", async () => {
   const at6 = await getOk("max_price=0.06&limit=100");
-  assert.equal(at6.meta.total, 4);
+  assert.equal(at6.meta.total, 3);
   const at5c = await getOk("max_price=0.05&limit=100");
   assert.equal(at5c.meta.total, 2);
   const at5 = await getOk("max_price=5&limit=1");
-  assert.equal(at5.meta.total, 1031);
+  assert.equal(at5.meta.total, 1029);
   assert.ok(at5.results.every((r) => r.cheapest.price <= 5));
 });
 
@@ -666,7 +666,7 @@ test("Fetch lands button filter: the exact request it issues shows all 10 (CEO, 
       "Verdant Catacombs", "Windswept Heath", "Wooded Foothills"].sort()
   );
   assert.equal(body.results[0].name, "Windswept Heath");
-  assert.equal(body.results[0].cheapest.price, 13.05);
+  assert.equal(body.results[0].cheapest.price, 12.81);
 });
 
 test("fetchlands fits legality at the API (corrected Nov 7): colorless CI fits every commander", async () => {
