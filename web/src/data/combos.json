@@ -2854,6 +2854,70 @@
       "title": "Siona, Captain of the Pyleas + Shielded by Faith",
       "total_from_scratch": 0.77,
       "verified_date": "2026-12-24"
+    },
+    {
+      "caveats": [
+        "The two-card loop (Deceiver Exarch + Splinter Twin) is $4.83. Jori En, Ruin Diver ($0.45) is the commander, not a loop piece \u2014 $5.28 buys all three cards. Any Izzet (blue-red) commander can host the pair in the 99; Jori En headlines because she draws a card off your second spell each turn, which digs toward the combo.",
+        "The original Deceiver Exarch is summoning sick the turn it lands: Splinter Twin grants it the tap ability, not haste, so the loop usually fires the turn after the Exarch enters \u2014 or immediately if anything else gives it haste. Flash helps: land the Exarch on an opponent's end step and it is ready on your turn. The token copies are exiled at the beginning of the next end step, but they attack the turn they are made, so the win lands first. Remove either piece and the loop stops.",
+        "Precon notes, verified whole-set Dec 25, 2026: none of the three cards is a precon original. Splinter Twin debuted in Rise of the Eldrazi (2010) and has no Commander-set printings at all; its cheapest printing is the Special Guests printing. Deceiver Exarch debuted in New Phyrexia (2011); it has Commander-set reprints (Commander 2013, Commander Anthology), so some players may already own a copy, but its cheapest printing is The List reprint. Jori En, Ruin Diver debuted in Oath of the Gatewatch (2016), has no Commander-set printings, and her cheapest printing is the original."
+      ],
+      "color_identity": [
+        "U",
+        "R"
+      ],
+      "combo_type": "infinite",
+      "episode": 48,
+      "id": "splinter-twin-deceiver-exarch",
+      "loop_steps": [
+        "Put Splinter Twin on Deceiver Exarch. Tap the enchanted Exarch: it creates a token that's a copy of itself, except it has haste.",
+        "The copy is a new Deceiver Exarch entering the battlefield, so its ability triggers: choose to untap target permanent you control \u2014 untap the original enchanted Exarch (not the copy).",
+        "Tap the original Exarch again. Repeat \u2014 +1 hasty 1/4 Deceiver Exarch token per lap, at no mana or card cost: infinite hasty tokens. Attack with all of them the same turn; the copies exile at the end step, after the win."
+      ],
+      "outcome": "Infinite hasty 1/4 Deceiver Exarch tokens: Splinter Twin lets the Exarch tap to copy itself, and every copy's enters-the-battlefield ability untaps the original, so the loop feeds itself and the whole army attacks the turn it is made. Jori En, Ruin Diver is the commander \u2014 she is not part of the loop, she draws cards toward it.",
+      "payoff_class": "tokens",
+      "pieces": [
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/6/c/6c788c44-e846-474a-8d9c-39284e5dae85.jpg?1783910399",
+          "finish": "nonfoil",
+          "name": "Deceiver Exarch",
+          "oracle_id": "3c939ea6-68b7-4965-b1d3-af1d3dc79778",
+          "oracle_text": "Flash (You may cast this spell any time you could cast an instant.)\nWhen this creature enters, choose one \u2014\n\u2022 Untap target permanent you control.\n\u2022 Tap target permanent an opponent controls.",
+          "price": 0.14,
+          "printing": "PLST #NPH-33",
+          "role": "engine"
+        },
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/a/0/a0c1323f-d468-4d8a-beed-5077d91b86d9.jpg?1790866154",
+          "finish": "nonfoil",
+          "name": "Splinter Twin",
+          "oracle_id": "2df3187b-4b91-4de9-9b26-d48a30700cec",
+          "oracle_text": "Enchant creature\nEnchanted creature has \"{T}: Create a token that's a copy of this creature, except it has haste. Exile that token at the beginning of the next end step.\"",
+          "price": 4.69,
+          "printing": "SPG #167",
+          "role": "spark"
+        },
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/9/0/900d3af7-a03f-4173-8a8a-bd146dec9c0f.jpg?1783937896",
+          "finish": "nonfoil",
+          "name": "Jori En, Ruin Diver",
+          "oracle_id": "4cd9b48e-5774-4a1c-857f-9f4a92db9b41",
+          "oracle_text": "Whenever you cast your second spell each turn, draw a card.",
+          "price": 0.45,
+          "printing": "OGW #155",
+          "role": "enabler"
+        }
+      ],
+      "prerequisites": [
+        "Deceiver Exarch on the battlefield, able to tap (in play since your turn began, or hasted)",
+        "Splinter Twin enchanting Deceiver Exarch",
+        "Jori En, Ruin Diver as your commander (she is not a loop piece \u2014 the pair works under any Izzet commander)",
+        "{2}{U} available to cast Deceiver Exarch and {2}{R}{R} to cast Splinter Twin"
+      ],
+      "reel_url": null,
+      "slug": "splinter-twin-deceiver-exarch",
+      "title": "Splinter Twin + Deceiver Exarch",
+      "total_from_scratch": 5.28,
+      "verified_date": "2026-12-27"
     }
   ]
 }
