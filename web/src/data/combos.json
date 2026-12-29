@@ -2918,6 +2918,59 @@
       "title": "Splinter Twin + Deceiver Exarch",
       "total_from_scratch": 5.28,
       "verified_date": "2026-12-27"
+    },
+    {
+      "caveats": [
+        "Kiki-Jiki, Mirror Breaker is both the commander and a loop piece \u2014 the two cards ($10.40) are the entire combo, with nothing else to buy. Any mono-red commander can host the pair in the 99, but Kiki-Jiki has to be on the battlefield for the loop to run, and as the commander he is always available.",
+        "Every token copy is sacrificed at the beginning of the next end step. They all have haste and attack the turn they are made, so the win lands first \u2014 but there is no keeping the army past the turn, and infinite creatures is still not the same as an instant win if the table can block or fog.",
+        "The loop lives and dies with Kiki-Jiki: remove him and it stops cold. Zealous Conscripts also costs five mana before the first copy exists, and the copy's enters-the-battlefield ability has to target Kiki-Jiki himself \u2014 gaining control of him is a no-op (he is already yours); the untap is the whole point.",
+        "Precon notes, verified whole-set Dec 29, 2026: neither card is a precon card. Kiki-Jiki, Mirror Breaker debuted in Champions of Kamigawa (2004) and has zero Commander-set printings across all 10 of its printings; its cheapest printing is The List reprint of the Modern Masters 2015 version. Zealous Conscripts debuted in Avacyn Restored (2012); its only Commander-set printing is a later Tales of Middle-earth Commander reprint, and at the Dec 29, 2026 verification its cheapest printings were tied at $0.28 \u2014 the original Avacyn Restored printing shown here and Modern Masters 2017."
+      ],
+      "color_identity": [
+        "R"
+      ],
+      "combo_type": "infinite",
+      "episode": 49,
+      "id": "kiki-jiki-zealous-conscripts",
+      "loop_steps": [
+        "With Kiki-Jiki, Mirror Breaker and Zealous Conscripts on the battlefield, tap Kiki-Jiki: create a token that's a copy of Zealous Conscripts (a nonlegendary creature, so a legal target), except it has haste. The token is sacrificed at the beginning of the next end step.",
+        "The token copy enters the battlefield and its ability triggers: gain control of target permanent until end of turn, untap that permanent, and it gains haste until end of turn. Target Kiki-Jiki himself \u2014 he is already yours, so the control change does nothing, but he untaps.",
+        "Tap Kiki-Jiki again and make another copy, whose enters-the-battlefield ability untaps him again. Repeat \u2014 +1 hasty 3/3 Zealous Conscripts token per lap, at no mana or card cost: infinite hasty 3/3 tokens, and they all attack the same turn."
+      ],
+      "outcome": "Infinite hasty 3/3 Zealous Conscripts tokens: Kiki-Jiki taps to copy the Conscripts, each copy's enters-the-battlefield ability untaps Kiki-Jiki himself, and he taps again. Kiki-Jiki, Mirror Breaker is the commander, so the two cards are the whole combo.",
+      "payoff_class": "tokens",
+      "pieces": [
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/a/9/a9814393-05f0-4b99-a599-0c62f0dc9c1d.jpg?1783931849",
+          "finish": "nonfoil",
+          "name": "Kiki-Jiki, Mirror Breaker",
+          "oracle_id": "a34b7416-cfe3-4a1e-a8c1-a3056b747519",
+          "oracle_text": "Haste\n{T}: Create a token that's a copy of target nonlegendary creature you control, except it has haste. Sacrifice it at the beginning of the next end step.",
+          "price": 10.12,
+          "printing": "PLST #MM2-121",
+          "role": "engine"
+        },
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/f/c/fc027b11-1ecc-430d-a862-586a14bb23c3.jpg?1783940672",
+          "finish": "nonfoil",
+          "name": "Zealous Conscripts",
+          "oracle_id": "1dae6f39-2cbd-485c-b190-017a26401fd4",
+          "oracle_text": "Haste\nWhen this creature enters, gain control of target permanent until end of turn. Untap that permanent. It gains haste until end of turn.",
+          "price": 0.28,
+          "printing": "AVR #166",
+          "role": "spark"
+        }
+      ],
+      "prerequisites": [
+        "Kiki-Jiki, Mirror Breaker on the battlefield (he is your commander)",
+        "Zealous Conscripts on the battlefield under your control",
+        "Kiki-Jiki able to tap (he has haste, so he can start the turn he lands)"
+      ],
+      "reel_url": null,
+      "slug": "kiki-jiki-zealous-conscripts",
+      "title": "Kiki-Jiki, Mirror Breaker + Zealous Conscripts",
+      "total_from_scratch": 10.4,
+      "verified_date": "2026-12-29"
     }
   ]
 }
