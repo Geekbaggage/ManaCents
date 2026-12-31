@@ -2971,6 +2971,71 @@
       "title": "Kiki-Jiki, Mirror Breaker + Zealous Conscripts",
       "total_from_scratch": 10.4,
       "verified_date": "2026-12-29"
+    },
+    {
+      "caveats": [
+        "Emmara, Soul of the Accord is the commander, not a loop piece \u2014 the two cards ($5.89) are the entire combo, and the pair works under any Selesnya commander. Emmara is the cleanest starter: whenever she becomes tapped she makes a 1/1 Soldier, and that first entry starts the loop.",
+        "The Beast tokens have no haste, so they attack the turn after they are made. The creatures already in play are the immediate threat: every lap puts a +1/+1 counter on each of them, so the board you already have grows without limit the turn the loop starts.",
+        "The loop lives and dies with its two pieces: remove Herd Baloth or Cathars' Crusade and it stops. The Baloth's trigger is a 'may,' so you choose when to stop \u2014 you are never forced to deck yourself or stall the game.",
+        "Precon notes, verified Dec 30, 2026: Herd Baloth debuted in Iconic Masters (2017) and has no Commander-set printings \u2014 never in a precon. Cathars' Crusade debuted in Avacyn Restored (2012, an expansion, not a precon original) but has later Commander-set reprints (Commander 2014 #67, Commander 2016 #61, Commander Anthology 2018 #20), so check your collection first; its cheapest printing is the Mystery Booster 2 one shown here. Emmara, Soul of the Accord debuted in Guilds of Ravnica (2018)."
+      ],
+      "color_identity": [
+        "G",
+        "W"
+      ],
+      "combo_type": "infinite",
+      "episode": 50,
+      "id": "herd-baloth-cathars-crusade",
+      "loop_steps": [
+        "With Herd Baloth and Cathars' Crusade on the battlefield, a creature enters under your control \u2014 Emmara, Soul of the Accord makes a 1/1 white Soldier token with lifelink whenever she becomes tapped, and any other creature entering works too.",
+        "Cathars' Crusade triggers: put a +1/+1 counter on each creature you control \u2014 including Herd Baloth.",
+        "Herd Baloth triggers on the counters: create a 4/4 green Beast token. The token enters, Cathars' Crusade triggers again, and the loop repeats \u2014 +1 4/4 Beast and +1/+1 counter on every creature you control per lap: infinite 4/4 Beasts and unbounded counters."
+      ],
+      "outcome": "Infinite 4/4 Beast tokens plus infinite +1/+1 counters on everything you control: a creature enters, Cathars' Crusade puts a counter on Herd Baloth, the Baloth makes a Beast, and the Beast entering restarts the chain. Emmara, Soul of the Accord commands the deck and starts the loop.",
+      "payoff_class": "tokens",
+      "pieces": [
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/c/1/c1e9cef5-c55f-47d9-9d2f-300dab8fcb0b.jpg?1783926829",
+          "finish": "nonfoil",
+          "name": "Herd Baloth",
+          "oracle_id": "03873314-6e64-43ab-95c0-3d8692a57a03",
+          "oracle_text": "Whenever one or more +1/+1 counters are put on this creature, you may create a 4/4 green Beast creature token.",
+          "price": 0.35,
+          "printing": "MH2 #165",
+          "role": "engine"
+        },
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/a/f/af1254a3-dc39-4365-ab53-c18d67cb0edf.jpg?1783910621",
+          "finish": "nonfoil",
+          "name": "Cathars' Crusade",
+          "oracle_id": "cc65ac73-5bef-4ecb-ad8e-39199084c027",
+          "oracle_text": "Whenever a creature you control enters, put a +1/+1 counter on each creature you control.",
+          "price": 5.54,
+          "printing": "MB2 #6",
+          "role": "spark"
+        },
+        {
+          "art": "https://cards.scryfall.io/art_crop/front/4/1/41b930ee-e16b-4612-87de-c03ecc6ff6db.jpg?1783934136",
+          "finish": "nonfoil",
+          "name": "Emmara, Soul of the Accord",
+          "oracle_id": "c65ba242-3369-48a9-864f-1b1f85238f67",
+          "oracle_text": "Whenever Emmara becomes tapped, create a 1/1 white Soldier creature token with lifelink.",
+          "price": 0.29,
+          "printing": "GRN #168",
+          "role": "enabler"
+        }
+      ],
+      "prerequisites": [
+        "Herd Baloth on the battlefield",
+        "Cathars' Crusade on the battlefield",
+        "A creature entering under your control to start the chain (Emmara, Soul of the Accord becoming tapped makes the first 1/1 Soldier)",
+        "Emmara, Soul of the Accord as your commander (she is not a loop piece \u2014 the pair works under any Selesnya commander)"
+      ],
+      "reel_url": null,
+      "slug": "herd-baloth-cathars-crusade",
+      "title": "Herd Baloth + Cathars' Crusade",
+      "total_from_scratch": 5.89,
+      "verified_date": "2026-12-31"
     }
   ]
 }
